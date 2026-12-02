@@ -1,0 +1,95 @@
+id,building,floor,number,name,type,capacity,accessible,aliases,node,start,dest,notes
+peace-gate,grounds,grounds-L0,,Peace Gate,Gate,,yes,entrance|Place des Nations,g-peace,yes,yes,Visitors and delegates 8 a.m.-5 p.m. weekdays; badge holders 7:30 a.m.-7:30 p.m. (website)
+pregny-gate,grounds,grounds-L0,,Pregny Gate,Gate,,yes,entrance|Avenue de la Paix|accreditation|badges,g-pregny,yes,yes,Badge issuance 8 a.m.-5 p.m.; Avenue de la Paix 14. Pregny Gate has a lift if needed (website)
+nations-gate,grounds,grounds-L0,,Nations Gate (exit),Gate,,yes,exit,g-nations,no,yes,Exit only
+door-tempus,TEMPUS,TEMPUS-L0,,Door TEMPUS,Door,,no,TEMPUS,d-TEMPUS,yes,yes,
+door-a13,A,A-L2,,Door A13,Door,,no,A13,d-A13,yes,yes,"Guided tours service: Concordia Hall, 2nd floor of Building A"
+door-a15,A,A-L2,,Door A15,Door,,yes,A15,d-A15,yes,yes,"Guided tours service: Concordia Hall, 2nd floor of Building A"
+door-a17,A,A-L2,,Door A17,Door,,no,A17,d-A17,yes,yes,
+door-a18,A,A-L1,,Door A18,Door,,no,A18,d-A18,yes,yes,
+door-b20,B,B-L1,,Door B20,Door,,no,B20,d-B20,yes,yes,
+door-c6,C,C-L1,,Door C6,Door,,yes,C6,d-C6,yes,yes,
+door-c21,C,C-L1,,Door C21,Door,,no,C21,d-C21,yes,yes,
+door-d9,D,D-L0,,Door D9,Door,,no,D9,d-D9,yes,yes,
+door-e39,E,E-L2,,Door E39,Door,,no,E39,d-E39,yes,yes,
+door-e40,E,E-L1,,Door E40,Door,,no,E40,d-E40,yes,yes,Listed as closed on the website: check
+door-h60,H,H-L1,,Door H60,Door,,yes,H60,d-H60,yes,yes,Electronic access control (badge)
+door-s1,S,S-Lm1,,Door S1,Door,,no,S1,d-S1,yes,yes,"Public door, open 8 a.m.-6 p.m. (website)"
+door-s2,S,S-L0,,Door S2,Door,,no,S2,d-S2,yes,yes,
+a-room-iii,A,A-L1,III,Room III,Conference room,,yes,Room 3|3|III|Salle III,r-a-room-iii,yes,yes,Nearest door: C6
+a-room-v,A,A-L1,V,Room V,Conference room,,yes,Room 5|5|V|Salle V,r-a-room-v,yes,yes,Nearest door: C6
+a-room-vi,A,A-L3,VI,Room VI,Conference room,,yes,Room 6|6|VI|Salle VI,r-a-room-vi,yes,yes,Nearest door: A13
+a-room-vii,A,A-L3,VII,Room VII,Conference room,,yes,Room 7|7|VII|Salle VII,r-a-room-vii,yes,yes,Nearest door: A13
+a-room-viii,A,A-L3,VIII,Room VIII,Conference room,,yes,Room 8|8|VIII|Salle VIII,r-a-room-viii,yes,yes,Nearest door: A13
+a-room-ix,A,A-L3,IX,Room IX,Conference room,,yes,Room 9|9|IX|Salle IX,r-a-room-ix,yes,yes,Nearest door: A13
+a-room-x,A,A-L3,X,Room X,Conference room,,yes,Room 10|10|X|Salle X,r-a-room-x,yes,yes,Nearest door: A15
+a-room-xi,A,A-L3,XI,Room XI,Conference room,,yes,Room 11|11|XI|Salle XI,r-a-room-xi,yes,yes,Nearest door: A15
+a-room-xii,A,A-L3,XII,Room XII,Conference room,,yes,Room 12|12|XII|Salle XII,r-a-room-xii,yes,yes,Nearest door: A15
+a-room-xiv,A,A-L1,XIV,Room XIV,Conference room,,yes,Room 14|14|XIV|Salle XIV,r-a-room-xiv,yes,yes,Nearest door: A18
+a-room-xv,A,A-L2,XV,Room XV,Conference room,,yes,Room 15|15|XV|Salle XV,r-a-room-xv,yes,yes,Nearest door: A11
+a-room-xvi,A,A-L5,XVI,Room XVI,Conference room,,yes,Room 16|16|XVI|Salle XVI,r-a-room-xvi,yes,yes,Nearest door: A13|A15
+a-concordia-1,A,A-L2,Concordia 1,Concordia 1,Conference room,,yes,Concordia|Salle Concordia,r-a-concordia-1,yes,yes,Nearest door: A13|A15
+a-concordia-2,A,A-L2,Concordia 2,Concordia 2,Conference room,,yes,Concordia|Salle Concordia,r-a-concordia-2,yes,yes,Nearest door: A13|A15
+a-concordia-3,A,A-L2,Concordia 3,Concordia 3,Conference room,,yes,Concordia|Salle Concordia,r-a-concordia-3,yes,yes,Nearest door: A13|A15
+a-concordia-4,A,A-L2,Concordia 4,Concordia 4,Conference room,,yes,Concordia|Salle Concordia,r-a-concordia-4,yes,yes,Nearest door: A13|A15
+a-concordia-5,A,A-L2,Concordia 5,Concordia 5,Conference room,,yes,Concordia|Salle Concordia,r-a-concordia-5,yes,yes,Nearest door: A13|A15
+assembly-hall,A,A-L3,,Assembly Hall,Conference hall,,yes,Assembly|Salle des Assemblées,r-assembly-hall,yes,yes,Nearest door: A13|A15
+c-room-i,C,C-L1,I,Room I,Conference room,,yes,Room 1|1|I,r-c-room-i,yes,yes,Nearest door: C6
+c-room-ii,C,C-L1,II,Room II,Conference room,,yes,Room 2|2|II,r-c-room-ii,yes,yes,Nearest door: C6
+c-room-iv,C,C-L3,IV,Room IV,Conference room,,yes,Room 4|4|IV,r-c-room-iv,yes,yes,Nearest door: C6
+council-chamber,C,C-L1,,Council Chamber,Conference room,,yes,Council,r-council-chamber,yes,yes,Nearest door: C6
+e-room-xvii,E,E-L1,XVII,Room XVII,Conference room,,yes,Room 17|17|XVII,r-e-room-xvii,yes,yes,Nearest door: E40
+e-room-xviii,E,E-L1,XVIII,Room XVIII,Conference room,,yes,Room 18|18|XVIII,r-e-room-xviii,yes,yes,Nearest door: E40
+e-room-xix,E,E-L3,XIX,Room XIX,Conference room,,yes,Room 19|19|XIX,r-e-room-xix,yes,yes,Nearest door: E40
+e-room-xx,E,E-L3,XX,Room XX,Conference room,,yes,Room 20|20|XX,r-e-room-xx,yes,yes,Nearest door: E40
+e-room-xxi,E,E-L1,XXI,Room XXI,Conference room,,yes,Room 21|21|XXI,r-e-room-xxi,yes,yes,Nearest door: E40
+e-room-xxii,E,E-L1,XXII,Room XXII,Conference room,,yes,Room 22|22|XXII,r-e-room-xxii,yes,yes,Nearest door: E40
+e-room-xxiii,E,E-L1,XXIII,Room XXIII,Conference room,,yes,Room 23|23|XXIII,r-e-room-xxiii,yes,yes,Nearest door: E40
+e-room-xxiv,E,E-L1,XXIV,Room XXIV,Conference room,,yes,Room 24|24|XXIV,r-e-room-xxiv,yes,yes,Nearest door: E40
+e-room-xxv,E,E-L1,XXV,Room XXV,Conference room,,yes,Room 25|25|XXV,r-e-room-xxv,yes,yes,Nearest door: E40
+e-room-xxvi,E,E-L1,XXVI,Room XXVI,Conference room,,yes,Room 26|26|XXVI,r-e-room-xxvi,yes,yes,Nearest door: E40
+e-room-xxvii,E,E-L1,XXVII,Room XXVII,Conference room,,yes,Room 27|27|XXVII,r-e-room-xxvii,yes,yes,Nearest door: E40
+b-library,B,B-L1,,Library,Library & museum,,yes,books|reading,r-b-library,yes,yes,Open 8:30-17:30. Nearest door: B20
+b-museum,B,B-L1,,United Nations Museum Geneva,Library & museum,,yes,museum|exhibition,r-b-museum,yes,yes,Open 9:00-17:00. Nearest door: B20
+b-archives,B,B-L3,,Archives Reading Room,Library & museum,,yes,archives,r-b-archives,yes,yes,Open 8:30-17:30. Nearest door: B20
+s-room-s1,S,S-L0,S1,Room S1,Conference room,,yes,S1,r-s-room-s1,yes,yes,Nearest door: S2
+s-room-s2,S,S-L3,S2,Room S2,Conference room,,yes,S2,r-s-room-s2,yes,yes,Nearest door: S2
+s-room-s3,S,S-L3,S3,Room S3,Conference room,,yes,S3,r-s-room-s3,yes,yes,Nearest door: S2
+s-room-s4,S,S-L3,S4,Room S4,Conference room,,yes,S4,r-s-room-s4,yes,yes,Nearest door: S2
+s-room-s5,S,S-L4,S5,Room S5,Conference room,,yes,S5,r-s-room-s5,yes,yes,Nearest door: S2
+tempus-1,TEMPUS,TEMPUS-L0,Tempus 1,Tempus 1,Conference room,,yes,Tempus,r-tempus-1,yes,yes,Open 8 a.m.-7 p.m. (website)
+tempus-2,TEMPUS,TEMPUS-L0,Tempus 2,Tempus 2,Conference room,,yes,Tempus,r-tempus-2,yes,yes,Open 8 a.m.-7 p.m. (website)
+tempus-3,TEMPUS,TEMPUS-L0,Tempus 3,Tempus 3,Conference room,,yes,Tempus,r-tempus-3,yes,yes,Open 8 a.m.-7 p.m. (website)
+s146,S,S-L1,S.146,Room S.146,Room,,yes,S146|S 146,r-s146,yes,yes,From your mock-up
+svc-safi-shop-post-office,S,S-Lm1,#1,SAFI Shop / Post Office,Shop,,yes,service,r-svc-safi-shop-post-office,yes,yes,Map pin 1. Nearest door: S1
+svc-medical-service,S,S-L1,#2,Medical Service,Medical,,yes,service,r-svc-medical-service,yes,yes,Map pin 2. Nearest door: S1
+svc-press-bar,C,C-L0,#3,Press Bar,Food & drink,,yes,service,r-svc-press-bar,yes,yes,Map pin 3. Nearest door: C6
+svc-salon-suisse,C,C-L3,#4,Salon Suisse,Food & drink,,yes,service,r-svc-salon-suisse,yes,yes,Map pin 4. Nearest door: C6
+svc-cafeteria,A,A-L0,#5,Cafeteria,Food & drink,,yes,service,r-svc-cafeteria,yes,yes,Map pin 5. Nearest door: A13|A15
+svc-delegates-restaurant,A,A-L8,#6,Delegates Restaurant,Food & drink,,yes,service,r-svc-delegates-restaurant,yes,yes,Map pin 6. Nearest door: A13|A15
+svc-concordia-bar,A,A-L2,#7,Concordia Bar,Food & drink,,yes,service,r-svc-concordia-bar,yes,yes,Map pin 7. Nearest door: A13|A15
+svc-guided-tours-un-stamps,E,E-L2,#8,Guided Tours / UN Stamps,Visitor service,,yes,service,r-svc-guided-tours-un-stamps,yes,yes,Map pin 8. Nearest door: E39
+svc-bookshop-souvenirs,E,E-L2,#9,Bookshop / Souvenirs,Shop,,yes,service,r-svc-bookshop-souvenirs,yes,yes,Map pin 9. Nearest door: E40
+svc-serpent-bar-pasta-corner,E,E-L1,#10,Serpent Bar / Pasta Corner,Food & drink,,yes,service,r-svc-serpent-bar-pasta-corner,yes,yes,Map pin 10. Nearest door: E40
+svc-ubs-bank-unfcu-bank,E,E-L2,#11,UBS Bank / UNFCU Bank,Bank,,yes,service,r-svc-ubs-bank-unfcu-bank,yes,yes,Map pin 11. Nearest door: E40
+svc-palette-bar,E,E-L6,#12,Palette Bar,Food & drink,,yes,service,r-svc-palette-bar,yes,yes,Map pin 12. Nearest door: E40
+svc-grab-n-go,H,H-L2,#13,Grab 'n' Go,Food & drink,,yes,service,r-svc-grab-n-go,yes,yes,Map pin 13. Nearest door: H60
+svc-client-support-centre,H,H-L1,#14,Client Support Centre,Service,,yes,service,r-svc-client-support-centre,yes,yes,Map pin 14. Nearest door: H60
+wc-a15-0,A,A-L0,,"Accessible toilet, Building A, ground floor",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-a15-0,no,yes,Listed under Door A15 near the Cafeteria
+wc-a13-2,A,A-L2,,"Accessible toilet, Building A, floor 2",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-a13-2,no,yes,Listed under Door A13
+wc-a13-3,A,A-L3,,"Accessible toilet, Building A, floor 3",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-a13-3,no,yes,Listed under Door A13
+wc-a13-5,A,A-L5,,"Accessible toilet, Building A, floor 5",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-a13-5,no,yes,Listed under Door A13
+wc-c6-0,C,C-L0,,"Accessible toilet, Building C, ground floor",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-c6-0,no,yes,Listed under Door C6
+wc-c6-1,C,C-L1,,"Accessible toilet, Building C, floor 1",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-c6-1,no,yes,Listed under Door C6
+wc-c6-2,C,C-L2,,"Accessible toilet, Building C, floor 2",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-c6-2,no,yes,Listed under Door C6
+wc-c6-3,C,C-L3,,"Accessible toilet, Building C, floor 3",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-c6-3,no,yes,Listed under Door C6
+wc-c6-4,C,C-L4,,"Accessible toilet, Building C, floor 4",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-c6-4,no,yes,Listed under Door C6
+wc-e40-1,E,E-L1,,"Accessible toilet, Building E, floor 1",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-e40-1,no,yes,Listed under Door E40
+wc-e40-3,E,E-L3,,"Accessible toilet, Building E, floor 3",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-e40-3,no,yes,Listed under Door E40
+wc-e40-6,E,E-L6,,"Accessible toilet, Building E, floor 6",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-e40-6,no,yes,Listed under Door E40
+wc-a17-3,A,A-L3,,"Accessible toilet, Building A, floor 3",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-a17-3,no,yes,Listed under Door A17
+wc-b20-0,B,B-L0,,"Accessible toilet, Building B, ground floor",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-b20-0,no,yes,Listed under Door B20
+wc-h60-0,H,H-L0,,"Accessible toilet, Building H, ground floor",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-h60-0,no,yes,Listed under Door H60 all floors (floor numbers assumed)
+wc-h60-1,H,H-L1,,"Accessible toilet, Building H, floor 1",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-h60-1,no,yes,Listed under Door H60 all floors (floor numbers assumed)
+wc-h60-2,H,H-L2,,"Accessible toilet, Building H, floor 2",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-h60-2,no,yes,Listed under Door H60 all floors (floor numbers assumed)
+wc-tempus-0,TEMPUS,TEMPUS-L0,,"Accessible toilet, Tempus, ground floor",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-tempus-0,no,yes,Listed under Door TEMPUS

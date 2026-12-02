@@ -1,0 +1,578 @@
+from,to,distance_m,kind,accessible,both,title,text,icon,image,alt,verified,source
+h-A-0,h-A-1,4,stairs,no,no,Take the stairs to floor 1,Go up to floor 1.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-0,h-A-1,3,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-0,h-A-2,8,stairs,no,no,Take the stairs to floor 2,Go up to floor 2.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-0,h-A-2,6,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-0,h-A-3,12,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-0,h-A-3,9,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-0,h-A-4,16,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-0,h-A-4,12,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-0,h-A-5,20,stairs,no,no,Take the stairs to floor 5,Go up to floor 5.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-0,h-A-5,15,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-0,h-A-6,24,stairs,no,no,Take the stairs to floor 6,Go up to floor 6.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-0,h-A-6,18,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-0,h-A-7,28,stairs,no,no,Take the stairs to floor 7,Go up to floor 7.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-0,h-A-7,21,lift,yes,no,Take the lift to floor 7,Go to floor 7.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-0,h-A-8,32,stairs,no,no,Take the stairs to floor 8,Go up to floor 8.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-0,h-A-8,24,lift,yes,no,Take the lift to floor 8,Go to floor 8.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-1,h-A-0,4,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-1,h-A-0,3,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-1,h-A-2,4,stairs,no,no,Take the stairs to floor 2,Go up to floor 2.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-1,h-A-2,3,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-1,h-A-3,8,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-1,h-A-3,6,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-1,h-A-4,12,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-1,h-A-4,9,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-1,h-A-5,16,stairs,no,no,Take the stairs to floor 5,Go up to floor 5.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-1,h-A-5,12,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-1,h-A-6,20,stairs,no,no,Take the stairs to floor 6,Go up to floor 6.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-1,h-A-6,15,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-1,h-A-7,24,stairs,no,no,Take the stairs to floor 7,Go up to floor 7.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-1,h-A-7,18,lift,yes,no,Take the lift to floor 7,Go to floor 7.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-1,h-A-8,28,stairs,no,no,Take the stairs to floor 8,Go up to floor 8.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-1,h-A-8,21,lift,yes,no,Take the lift to floor 8,Go to floor 8.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-2,h-A-0,8,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-2,h-A-0,6,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-2,h-A-1,4,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-2,h-A-1,3,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-2,h-A-3,4,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-2,h-A-3,3,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-2,h-A-4,8,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-2,h-A-4,6,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-2,h-A-5,12,stairs,no,no,Take the stairs to floor 5,Go up to floor 5.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-2,h-A-5,9,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-2,h-A-6,16,stairs,no,no,Take the stairs to floor 6,Go up to floor 6.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-2,h-A-6,12,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-2,h-A-7,20,stairs,no,no,Take the stairs to floor 7,Go up to floor 7.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-2,h-A-7,15,lift,yes,no,Take the lift to floor 7,Go to floor 7.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-2,h-A-8,24,stairs,no,no,Take the stairs to floor 8,Go up to floor 8.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-2,h-A-8,18,lift,yes,no,Take the lift to floor 8,Go to floor 8.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-3,h-A-0,12,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-3,h-A-0,9,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-3,h-A-1,8,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-3,h-A-1,6,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-3,h-A-2,4,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-3,h-A-2,3,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-3,h-A-4,4,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-3,h-A-4,3,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-3,h-A-5,8,stairs,no,no,Take the stairs to floor 5,Go up to floor 5.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-3,h-A-5,6,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-3,h-A-6,12,stairs,no,no,Take the stairs to floor 6,Go up to floor 6.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-3,h-A-6,9,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-3,h-A-7,16,stairs,no,no,Take the stairs to floor 7,Go up to floor 7.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-3,h-A-7,12,lift,yes,no,Take the lift to floor 7,Go to floor 7.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-3,h-A-8,20,stairs,no,no,Take the stairs to floor 8,Go up to floor 8.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-3,h-A-8,15,lift,yes,no,Take the lift to floor 8,Go to floor 8.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-4,h-A-0,16,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-4,h-A-0,12,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-4,h-A-1,12,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-4,h-A-1,9,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-4,h-A-2,8,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-4,h-A-2,6,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-4,h-A-3,4,stairs,no,no,Take the stairs to floor 3,Go down to floor 3.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-4,h-A-3,3,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-4,h-A-5,4,stairs,no,no,Take the stairs to floor 5,Go up to floor 5.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-4,h-A-5,3,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-4,h-A-6,8,stairs,no,no,Take the stairs to floor 6,Go up to floor 6.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-4,h-A-6,6,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-4,h-A-7,12,stairs,no,no,Take the stairs to floor 7,Go up to floor 7.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-4,h-A-7,9,lift,yes,no,Take the lift to floor 7,Go to floor 7.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-4,h-A-8,16,stairs,no,no,Take the stairs to floor 8,Go up to floor 8.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-4,h-A-8,12,lift,yes,no,Take the lift to floor 8,Go to floor 8.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-5,h-A-0,20,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-5,h-A-0,15,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-5,h-A-1,16,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-5,h-A-1,12,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-5,h-A-2,12,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-5,h-A-2,9,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-5,h-A-3,8,stairs,no,no,Take the stairs to floor 3,Go down to floor 3.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-5,h-A-3,6,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-5,h-A-4,4,stairs,no,no,Take the stairs to floor 4,Go down to floor 4.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-5,h-A-4,3,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-5,h-A-6,4,stairs,no,no,Take the stairs to floor 6,Go up to floor 6.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-5,h-A-6,3,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-5,h-A-7,8,stairs,no,no,Take the stairs to floor 7,Go up to floor 7.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-5,h-A-7,6,lift,yes,no,Take the lift to floor 7,Go to floor 7.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-5,h-A-8,12,stairs,no,no,Take the stairs to floor 8,Go up to floor 8.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-5,h-A-8,9,lift,yes,no,Take the lift to floor 8,Go to floor 8.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-6,h-A-0,24,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-6,h-A-0,18,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-6,h-A-1,20,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-6,h-A-1,15,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-6,h-A-2,16,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-6,h-A-2,12,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-6,h-A-3,12,stairs,no,no,Take the stairs to floor 3,Go down to floor 3.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-6,h-A-3,9,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-6,h-A-4,8,stairs,no,no,Take the stairs to floor 4,Go down to floor 4.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-6,h-A-4,6,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-6,h-A-5,4,stairs,no,no,Take the stairs to floor 5,Go down to floor 5.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-6,h-A-5,3,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-6,h-A-7,4,stairs,no,no,Take the stairs to floor 7,Go up to floor 7.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-6,h-A-7,3,lift,yes,no,Take the lift to floor 7,Go to floor 7.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-6,h-A-8,8,stairs,no,no,Take the stairs to floor 8,Go up to floor 8.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-6,h-A-8,6,lift,yes,no,Take the lift to floor 8,Go to floor 8.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-7,h-A-0,28,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-7,h-A-0,21,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-7,h-A-1,24,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-7,h-A-1,18,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-7,h-A-2,20,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-7,h-A-2,15,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-7,h-A-3,16,stairs,no,no,Take the stairs to floor 3,Go down to floor 3.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-7,h-A-3,12,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-7,h-A-4,12,stairs,no,no,Take the stairs to floor 4,Go down to floor 4.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-7,h-A-4,9,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-7,h-A-5,8,stairs,no,no,Take the stairs to floor 5,Go down to floor 5.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-7,h-A-5,6,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-7,h-A-6,4,stairs,no,no,Take the stairs to floor 6,Go down to floor 6.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-7,h-A-6,3,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-7,h-A-8,4,stairs,no,no,Take the stairs to floor 8,Go up to floor 8.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-A-7,h-A-8,3,lift,yes,no,Take the lift to floor 8,Go to floor 8.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-8,h-A-0,32,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-8,h-A-0,24,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-8,h-A-1,28,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-8,h-A-1,21,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-8,h-A-2,24,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-8,h-A-2,18,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-8,h-A-3,20,stairs,no,no,Take the stairs to floor 3,Go down to floor 3.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-8,h-A-3,15,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-8,h-A-4,16,stairs,no,no,Take the stairs to floor 4,Go down to floor 4.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-8,h-A-4,12,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-8,h-A-5,12,stairs,no,no,Take the stairs to floor 5,Go down to floor 5.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-8,h-A-5,9,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-8,h-A-6,8,stairs,no,no,Take the stairs to floor 6,Go down to floor 6.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-8,h-A-6,6,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-A-8,h-A-7,4,stairs,no,no,Take the stairs to floor 7,Go down to floor 7.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-A-8,h-A-7,3,lift,yes,no,Take the lift to floor 7,Go to floor 7.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-B-0,h-B-1,4,stairs,no,no,Take the stairs to floor 1,Go up to floor 1.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-B-0,h-B-2,8,stairs,no,no,Take the stairs to floor 2,Go up to floor 2.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-B-0,h-B-3,12,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-B-1,h-B-0,4,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-B-1,h-B-2,4,stairs,no,no,Take the stairs to floor 2,Go up to floor 2.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-B-1,h-B-3,8,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-B-2,h-B-0,8,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-B-2,h-B-1,4,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-B-2,h-B-3,4,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-B-3,h-B-0,12,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-B-3,h-B-1,8,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-B-3,h-B-2,4,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-C-0,h-C-1,4,stairs,no,no,Take the stairs to floor 1,Go up to floor 1.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-C-0,h-C-1,3,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-0,h-C-2,8,stairs,no,no,Take the stairs to floor 2,Go up to floor 2.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-C-0,h-C-2,6,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-0,h-C-3,12,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-C-0,h-C-3,9,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-0,h-C-4,16,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-C-0,h-C-4,12,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-1,h-C-0,4,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-C-1,h-C-0,3,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-1,h-C-2,4,stairs,no,no,Take the stairs to floor 2,Go up to floor 2.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-C-1,h-C-2,3,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-1,h-C-3,8,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-C-1,h-C-3,6,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-1,h-C-4,12,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-C-1,h-C-4,9,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-2,h-C-0,8,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-C-2,h-C-0,6,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-2,h-C-1,4,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-C-2,h-C-1,3,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-2,h-C-3,4,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-C-2,h-C-3,3,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-2,h-C-4,8,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-C-2,h-C-4,6,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-3,h-C-0,12,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-C-3,h-C-0,9,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-3,h-C-1,8,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-C-3,h-C-1,6,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-3,h-C-2,4,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-C-3,h-C-2,3,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-3,h-C-4,4,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-C-3,h-C-4,3,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-4,h-C-0,16,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-C-4,h-C-0,12,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-4,h-C-1,12,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-C-4,h-C-1,9,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-4,h-C-2,8,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-C-4,h-C-2,6,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-C-4,h-C-3,4,stairs,no,no,Take the stairs to floor 3,Go down to floor 3.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-C-4,h-C-3,3,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-0,h-E-1,4,stairs,no,no,Take the stairs to floor 1,Go up to floor 1.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-0,h-E-1,3,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-0,h-E-2,8,stairs,no,no,Take the stairs to floor 2,Go up to floor 2.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-0,h-E-2,6,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-0,h-E-3,12,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-0,h-E-3,9,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-0,h-E-4,16,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-0,h-E-4,12,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-0,h-E-5,20,stairs,no,no,Take the stairs to floor 5,Go up to floor 5.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-0,h-E-5,15,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-0,h-E-6,24,stairs,no,no,Take the stairs to floor 6,Go up to floor 6.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-0,h-E-6,18,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-1,h-E-0,4,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-1,h-E-0,3,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-1,h-E-2,4,stairs,no,no,Take the stairs to floor 2,Go up to floor 2.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-1,h-E-2,3,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-1,h-E-3,8,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-1,h-E-3,6,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-1,h-E-4,12,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-1,h-E-4,9,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-1,h-E-5,16,stairs,no,no,Take the stairs to floor 5,Go up to floor 5.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-1,h-E-5,12,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-1,h-E-6,20,stairs,no,no,Take the stairs to floor 6,Go up to floor 6.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-1,h-E-6,15,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-2,h-E-0,8,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-2,h-E-0,6,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-2,h-E-1,4,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-2,h-E-1,3,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-2,h-E-3,4,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-2,h-E-3,3,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-2,h-E-4,8,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-2,h-E-4,6,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-2,h-E-5,12,stairs,no,no,Take the stairs to floor 5,Go up to floor 5.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-2,h-E-5,9,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-2,h-E-6,16,stairs,no,no,Take the stairs to floor 6,Go up to floor 6.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-2,h-E-6,12,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-3,h-E-0,12,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-3,h-E-0,9,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-3,h-E-1,8,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-3,h-E-1,6,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-3,h-E-2,4,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-3,h-E-2,3,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-3,h-E-4,4,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-3,h-E-4,3,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-3,h-E-5,8,stairs,no,no,Take the stairs to floor 5,Go up to floor 5.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-3,h-E-5,6,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-3,h-E-6,12,stairs,no,no,Take the stairs to floor 6,Go up to floor 6.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-3,h-E-6,9,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-4,h-E-0,16,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-4,h-E-0,12,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-4,h-E-1,12,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-4,h-E-1,9,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-4,h-E-2,8,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-4,h-E-2,6,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-4,h-E-3,4,stairs,no,no,Take the stairs to floor 3,Go down to floor 3.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-4,h-E-3,3,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-4,h-E-5,4,stairs,no,no,Take the stairs to floor 5,Go up to floor 5.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-4,h-E-5,3,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-4,h-E-6,8,stairs,no,no,Take the stairs to floor 6,Go up to floor 6.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-4,h-E-6,6,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-5,h-E-0,20,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-5,h-E-0,15,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-5,h-E-1,16,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-5,h-E-1,12,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-5,h-E-2,12,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-5,h-E-2,9,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-5,h-E-3,8,stairs,no,no,Take the stairs to floor 3,Go down to floor 3.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-5,h-E-3,6,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-5,h-E-4,4,stairs,no,no,Take the stairs to floor 4,Go down to floor 4.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-5,h-E-4,3,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-5,h-E-6,4,stairs,no,no,Take the stairs to floor 6,Go up to floor 6.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-E-5,h-E-6,3,lift,yes,no,Take the lift to floor 6,Go to floor 6.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-6,h-E-0,24,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-6,h-E-0,18,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-6,h-E-1,20,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-6,h-E-1,15,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-6,h-E-2,16,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-6,h-E-2,12,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-6,h-E-3,12,stairs,no,no,Take the stairs to floor 3,Go down to floor 3.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-6,h-E-3,9,lift,yes,no,Take the lift to floor 3,Go to floor 3.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-6,h-E-4,8,stairs,no,no,Take the stairs to floor 4,Go down to floor 4.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-6,h-E-4,6,lift,yes,no,Take the lift to floor 4,Go to floor 4.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-E-6,h-E-5,4,stairs,no,no,Take the stairs to floor 5,Go down to floor 5.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-E-6,h-E-5,3,lift,yes,no,Take the lift to floor 5,Go to floor 5.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-H-0,h-H-1,4,stairs,no,no,Take the stairs to floor 1,Go up to floor 1.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-H-0,h-H-1,3,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-H-0,h-H-2,8,stairs,no,no,Take the stairs to floor 2,Go up to floor 2.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-H-0,h-H-2,6,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-H-1,h-H-0,4,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-H-1,h-H-0,3,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-H-1,h-H-2,4,stairs,no,no,Take the stairs to floor 2,Go up to floor 2.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-H-1,h-H-2,3,lift,yes,no,Take the lift to floor 2,Go to floor 2.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-H-2,h-H-0,8,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-H-2,h-H-0,6,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-H-2,h-H-1,4,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-H-2,h-H-1,3,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-S-0,h-S--1,4,stairs,no,no,Take the stairs to floor -1,Go down to floor -1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-S-1,h-S-0,4,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-S-1,h-S-2,4,stairs,no,no,Take the stairs to floor 2,Go up to floor 2.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-S-2,h-S-1,4,stairs,no,no,Take the stairs to floor 1,Go down to floor 1.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-S-2,h-S-3,4,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-S-3,h-S-2,4,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-S-3,h-S-4,4,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-S-4,h-S-3,4,stairs,no,no,Take the stairs to floor 3,Go down to floor 3.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+d-TEMPUS,in-TEMPUS,8,door,no,no,Enter Building TEMPUS through Door TEMPUS,Enter through Door TEMPUS.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-TEMPUS,h-TEMPUS-0,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-TEMPUS-0,in-TEMPUS,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-TEMPUS,d-TEMPUS,8,door,no,no,,,,,,no,generated from PDF/seed
+d-A13,in-A13,8,door,no,no,Enter Building A through Door A13,Enter through Door A13.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-A13,h-A-2,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-2,in-A13,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-A13,d-A13,8,door,no,no,,,,,,no,generated from PDF/seed
+d-A15,in-A15,8,door,yes,no,Enter Building A through Door A15,Enter through Door A15.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-A15,h-A-2,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-2,in-A15,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-A15,d-A15,8,door,yes,no,,,,,,no,generated from PDF/seed
+d-A17,in-A17,8,door,no,no,Enter Building A through Door A17,Enter through Door A17.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-A17,h-A-2,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-2,in-A17,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-A17,d-A17,8,door,no,no,,,,,,no,generated from PDF/seed
+d-A18,in-A18,8,door,no,no,Enter Building A through Door A18,Enter through Door A18.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-A18,h-A-1,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-1,in-A18,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-A18,d-A18,8,door,no,no,,,,,,no,generated from PDF/seed
+d-B20,in-B20,8,door,no,no,Enter Building B through Door B20,Enter through Door B20.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-B20,h-B-1,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-B-1,in-B20,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-B20,d-B20,8,door,no,no,,,,,,no,generated from PDF/seed
+d-C6,in-C6,8,door,yes,no,Enter Building C through Door C6,Enter through Door C6.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-C6,h-C-1,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-1,in-C6,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-C6,d-C6,8,door,yes,no,,,,,,no,generated from PDF/seed
+d-C21,in-C21,8,door,no,no,Enter Building C through Door C21,Enter through Door C21.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-C21,h-C-1,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-1,in-C21,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-C21,d-C21,8,door,no,no,,,,,,no,generated from PDF/seed
+d-D9,in-D9,8,door,no,no,Enter Building D through Door D9,Enter through Door D9.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-D9,h-D-0,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-D-0,in-D9,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-D9,d-D9,8,door,no,no,,,,,,no,generated from PDF/seed
+d-E39,in-E39,8,door,no,no,Enter Building E through Door E39,Enter through Door E39.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-E39,h-E-2,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-2,in-E39,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-E39,d-E39,8,door,no,no,,,,,,no,generated from PDF/seed
+d-E40,in-E40,8,door,no,no,Enter Building E through Door E40,Enter through Door E40.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-E40,h-E-1,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-1,in-E40,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-E40,d-E40,8,door,no,no,,,,,,no,generated from PDF/seed
+d-H60,in-H60,8,door,yes,no,Enter Building H through Door H60,Enter through Door H60.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-H60,h-H-1,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-H-1,in-H60,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-H60,d-H60,8,door,yes,no,,,,,,no,generated from PDF/seed
+in-S1,h-S--1,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-S--1,in-S1,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-S1,d-S1,8,door,no,no,,,,,,no,generated from PDF/seed
+d-S2,in-S2,8,door,no,no,Enter Building S through Door S2,Enter through Door S2.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
+in-S2,h-S-0,10,walk,yes,no,,,,,,no,generated from PDF/seed
+h-S-0,in-S2,10,walk,yes,no,,,,,,no,generated from PDF/seed
+in-S2,d-S2,8,door,no,no,,,,,,no,generated from PDF/seed
+h-A-1,r-a-room-iii,25,walk,yes,no,Go to Room III,Follow the signs to Room III on floor 1.|Nearest door: C6,straight,,,no,generated from PDF/seed
+r-a-room-iii,h-A-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-1,r-a-room-v,25,walk,yes,no,Go to Room V,Follow the signs to Room V on floor 1.|Nearest door: C6,straight,,,no,generated from PDF/seed
+r-a-room-v,h-A-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-3,r-a-room-vi,25,walk,yes,no,Go to Room VI,Follow the signs to Room VI on floor 3.|Nearest door: A13,straight,,,no,generated from PDF/seed
+r-a-room-vi,h-A-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-3,r-a-room-vii,25,walk,yes,no,Go to Room VII,Follow the signs to Room VII on floor 3.|Nearest door: A13,straight,,,no,generated from PDF/seed
+r-a-room-vii,h-A-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-3,r-a-room-viii,25,walk,yes,no,Go to Room VIII,Follow the signs to Room VIII on floor 3.|Nearest door: A13,straight,,,no,generated from PDF/seed
+r-a-room-viii,h-A-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-3,r-a-room-ix,25,walk,yes,no,Go to Room IX,Follow the signs to Room IX on floor 3.|Nearest door: A13,straight,,,no,generated from PDF/seed
+r-a-room-ix,h-A-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+r-a-room-x,h-A-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+r-a-room-xi,h-A-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+r-a-room-xii,h-A-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+r-a-room-xiv,h-A-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-2,r-a-room-xv,25,walk,yes,no,Go to Room XV,Follow the signs to Room XV on floor 2.|Nearest door: A11,straight,,,no,generated from PDF/seed
+r-a-room-xv,h-A-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+r-a-room-xvi,h-A-5,25,walk,yes,no,,,,,,no,generated from PDF/seed
+r-a-concordia-1,h-A-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+r-a-concordia-2,h-A-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+r-a-concordia-3,h-A-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+r-a-concordia-4,h-A-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+r-a-concordia-5,h-A-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+r-assembly-hall,h-A-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-1,r-c-room-i,25,walk,yes,no,Go to Room I,Follow the signs to Room I on floor 1.|Nearest door: C6,straight,,,no,generated from PDF/seed
+r-c-room-i,h-C-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-1,r-c-room-ii,25,walk,yes,no,Go to Room II,Follow the signs to Room II on floor 1.|Nearest door: C6,straight,,,no,generated from PDF/seed
+r-c-room-ii,h-C-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-3,r-c-room-iv,25,walk,yes,no,Go to Room IV,Follow the signs to Room IV on floor 3.|Nearest door: C6,straight,,,no,generated from PDF/seed
+r-c-room-iv,h-C-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-1,r-council-chamber,25,walk,yes,no,Go to Council Chamber,Follow the signs to Council Chamber on floor 1.|Nearest door: C6,straight,,,no,generated from PDF/seed
+r-council-chamber,h-C-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-1,r-e-room-xvii,25,walk,yes,no,Go to Room XVII,Follow the signs to Room XVII on floor 1.|Nearest door: E40,straight,,,no,generated from PDF/seed
+r-e-room-xvii,h-E-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-1,r-e-room-xviii,25,walk,yes,no,Go to Room XVIII,Follow the signs to Room XVIII on floor 1.|Nearest door: E40,straight,,,no,generated from PDF/seed
+r-e-room-xviii,h-E-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-3,r-e-room-xix,25,walk,yes,no,Go to Room XIX,Follow the signs to Room XIX on floor 3.|Nearest door: E40,straight,,,no,generated from PDF/seed
+r-e-room-xix,h-E-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-3,r-e-room-xx,25,walk,yes,no,Go to Room XX,Follow the signs to Room XX on floor 3.|Nearest door: E40,straight,,,no,generated from PDF/seed
+r-e-room-xx,h-E-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-1,r-e-room-xxi,25,walk,yes,no,Go to Room XXI,Follow the signs to Room XXI on floor 1.|Nearest door: E40,straight,,,no,generated from PDF/seed
+r-e-room-xxi,h-E-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-1,r-e-room-xxii,25,walk,yes,no,Go to Room XXII,Follow the signs to Room XXII on floor 1.|Nearest door: E40,straight,,,no,generated from PDF/seed
+r-e-room-xxii,h-E-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-1,r-e-room-xxiii,25,walk,yes,no,Go to Room XXIII,Follow the signs to Room XXIII on floor 1.|Nearest door: E40,straight,,,no,generated from PDF/seed
+r-e-room-xxiii,h-E-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-1,r-e-room-xxiv,25,walk,yes,no,Go to Room XXIV,Follow the signs to Room XXIV on floor 1.|Nearest door: E40,straight,,,no,generated from PDF/seed
+r-e-room-xxiv,h-E-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-1,r-e-room-xxv,25,walk,yes,no,Go to Room XXV,Follow the signs to Room XXV on floor 1.|Nearest door: E40,straight,,,no,generated from PDF/seed
+r-e-room-xxv,h-E-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-1,r-e-room-xxvi,25,walk,yes,no,Go to Room XXVI,Follow the signs to Room XXVI on floor 1.|Nearest door: E40,straight,,,no,generated from PDF/seed
+r-e-room-xxvi,h-E-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-1,r-e-room-xxvii,25,walk,yes,no,Go to Room XXVII,Follow the signs to Room XXVII on floor 1.|Nearest door: E40,straight,,,no,generated from PDF/seed
+r-e-room-xxvii,h-E-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-B-1,r-b-library,25,walk,yes,no,Go to Library,Follow the signs to Library on floor 1.,straight,,,no,generated from PDF/seed
+r-b-library,h-B-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-B-1,r-b-museum,25,walk,yes,no,Go to United Nations Museum Geneva,Follow the signs to United Nations Museum Geneva on floor 1.,straight,,,no,generated from PDF/seed
+r-b-museum,h-B-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-B-3,r-b-archives,25,walk,yes,no,Go to Archives Reading Room,Follow the signs to Archives Reading Room on floor 3.,straight,,,no,generated from PDF/seed
+r-b-archives,h-B-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-S-0,r-s-room-s1,25,walk,yes,no,Go to Room S1,Follow the signs to Room S1 on ground floor.|Nearest door: S2,straight,,,no,generated from PDF/seed
+r-s-room-s1,h-S-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-S-3,r-s-room-s2,25,walk,yes,no,Go to Room S2,Follow the signs to Room S2 on floor 3.|Nearest door: S2,straight,,,no,generated from PDF/seed
+r-s-room-s2,h-S-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-S-3,r-s-room-s3,25,walk,yes,no,Go to Room S3,Follow the signs to Room S3 on floor 3.|Nearest door: S2,straight,,,no,generated from PDF/seed
+r-s-room-s3,h-S-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-S-3,r-s-room-s4,25,walk,yes,no,Go to Room S4,Follow the signs to Room S4 on floor 3.|Nearest door: S2,straight,,,no,generated from PDF/seed
+r-s-room-s4,h-S-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-S-4,r-s-room-s5,25,walk,yes,no,Go to Room S5,Follow the signs to Room S5 on floor 4.|Nearest door: S2,straight,,,no,generated from PDF/seed
+r-s-room-s5,h-S-4,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-TEMPUS-0,r-tempus-1,25,walk,yes,no,Go to Tempus 1,Follow the signs to Tempus 1 on ground floor.,straight,,,no,generated from PDF/seed
+r-tempus-1,h-TEMPUS-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-TEMPUS-0,r-tempus-2,25,walk,yes,no,Go to Tempus 2,Follow the signs to Tempus 2 on ground floor.,straight,,,no,generated from PDF/seed
+r-tempus-2,h-TEMPUS-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-TEMPUS-0,r-tempus-3,25,walk,yes,no,Go to Tempus 3,Follow the signs to Tempus 3 on ground floor.,straight,,,no,generated from PDF/seed
+r-tempus-3,h-TEMPUS-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+r-s146,h-S-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-S--1,r-svc-safi-shop-post-office,25,walk,yes,no,Go to SAFI Shop / Post Office,Follow the signs to SAFI Shop / Post Office on floor -1.,straight,,,no,generated from PDF/seed
+r-svc-safi-shop-post-office,h-S--1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-S-1,r-svc-medical-service,25,walk,yes,no,Go to Medical Service,Follow the signs to Medical Service on floor 1.,straight,,,no,generated from PDF/seed
+r-svc-medical-service,h-S-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-0,r-svc-press-bar,25,walk,yes,no,Go to Press Bar,Follow the signs to Press Bar on ground floor.,straight,,,no,generated from PDF/seed
+r-svc-press-bar,h-C-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-3,r-svc-salon-suisse,25,walk,yes,no,Go to Salon Suisse,Follow the signs to Salon Suisse on floor 3.,straight,,,no,generated from PDF/seed
+r-svc-salon-suisse,h-C-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-0,r-svc-cafeteria,25,walk,yes,no,Go to Cafeteria,Follow the signs to Cafeteria on ground floor.,straight,,,no,generated from PDF/seed
+r-svc-cafeteria,h-A-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-8,r-svc-delegates-restaurant,25,walk,yes,no,Go to Delegates Restaurant,Follow the signs to Delegates Restaurant on floor 8.,straight,,,no,generated from PDF/seed
+r-svc-delegates-restaurant,h-A-8,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-2,r-svc-concordia-bar,25,walk,yes,no,Go to Concordia Bar,Follow the signs to Concordia Bar on floor 2.,straight,,,no,generated from PDF/seed
+r-svc-concordia-bar,h-A-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-2,r-svc-guided-tours-un-stamps,25,walk,yes,no,Go to Guided Tours / UN Stamps,Follow the signs to Guided Tours / UN Stamps on floor 2.,straight,,,no,generated from PDF/seed
+r-svc-guided-tours-un-stamps,h-E-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-2,r-svc-bookshop-souvenirs,25,walk,yes,no,Go to Bookshop / Souvenirs,Follow the signs to Bookshop / Souvenirs on floor 2.,straight,,,no,generated from PDF/seed
+r-svc-bookshop-souvenirs,h-E-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-1,r-svc-serpent-bar-pasta-corner,25,walk,yes,no,Go to Serpent Bar / Pasta Corner,Follow the signs to Serpent Bar / Pasta Corner on floor 1.,straight,,,no,generated from PDF/seed
+r-svc-serpent-bar-pasta-corner,h-E-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-2,r-svc-ubs-bank-unfcu-bank,25,walk,yes,no,Go to UBS Bank / UNFCU Bank,Follow the signs to UBS Bank / UNFCU Bank on floor 2.,straight,,,no,generated from PDF/seed
+r-svc-ubs-bank-unfcu-bank,h-E-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-6,r-svc-palette-bar,25,walk,yes,no,Go to Palette Bar,Follow the signs to Palette Bar on floor 6.,straight,,,no,generated from PDF/seed
+r-svc-palette-bar,h-E-6,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-H-2,r-svc-grab-n-go,25,walk,yes,no,Go to Grab 'n' Go,Follow the signs to Grab 'n' Go on floor 2.,straight,,,no,generated from PDF/seed
+r-svc-grab-n-go,h-H-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-H-1,r-svc-client-support-centre,25,walk,yes,no,Go to Client Support Centre,Follow the signs to Client Support Centre on floor 1.,straight,,,no,generated from PDF/seed
+r-svc-client-support-centre,h-H-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-0,r-wc-a15-0,25,walk,yes,no,"Go to Accessible toilet, Building A, ground floor","Follow the signs to Accessible toilet, Building A, ground floor on ground floor.",straight,,,no,generated from PDF/seed
+r-wc-a15-0,h-A-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-2,r-wc-a13-2,25,walk,yes,no,"Go to Accessible toilet, Building A, floor 2","Follow the signs to Accessible toilet, Building A, floor 2 on floor 2.",straight,,,no,generated from PDF/seed
+r-wc-a13-2,h-A-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-3,r-wc-a13-3,25,walk,yes,no,"Go to Accessible toilet, Building A, floor 3","Follow the signs to Accessible toilet, Building A, floor 3 on floor 3.",straight,,,no,generated from PDF/seed
+r-wc-a13-3,h-A-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-5,r-wc-a13-5,25,walk,yes,no,"Go to Accessible toilet, Building A, floor 5","Follow the signs to Accessible toilet, Building A, floor 5 on floor 5.",straight,,,no,generated from PDF/seed
+r-wc-a13-5,h-A-5,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-0,r-wc-c6-0,25,walk,yes,no,"Go to Accessible toilet, Building C, ground floor","Follow the signs to Accessible toilet, Building C, ground floor on ground floor.",straight,,,no,generated from PDF/seed
+r-wc-c6-0,h-C-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-1,r-wc-c6-1,25,walk,yes,no,"Go to Accessible toilet, Building C, floor 1","Follow the signs to Accessible toilet, Building C, floor 1 on floor 1.",straight,,,no,generated from PDF/seed
+r-wc-c6-1,h-C-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-2,r-wc-c6-2,25,walk,yes,no,"Go to Accessible toilet, Building C, floor 2","Follow the signs to Accessible toilet, Building C, floor 2 on floor 2.",straight,,,no,generated from PDF/seed
+r-wc-c6-2,h-C-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-3,r-wc-c6-3,25,walk,yes,no,"Go to Accessible toilet, Building C, floor 3","Follow the signs to Accessible toilet, Building C, floor 3 on floor 3.",straight,,,no,generated from PDF/seed
+r-wc-c6-3,h-C-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-C-4,r-wc-c6-4,25,walk,yes,no,"Go to Accessible toilet, Building C, floor 4","Follow the signs to Accessible toilet, Building C, floor 4 on floor 4.",straight,,,no,generated from PDF/seed
+r-wc-c6-4,h-C-4,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-1,r-wc-e40-1,25,walk,yes,no,"Go to Accessible toilet, Building E, floor 1","Follow the signs to Accessible toilet, Building E, floor 1 on floor 1.",straight,,,no,generated from PDF/seed
+r-wc-e40-1,h-E-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-3,r-wc-e40-3,25,walk,yes,no,"Go to Accessible toilet, Building E, floor 3","Follow the signs to Accessible toilet, Building E, floor 3 on floor 3.",straight,,,no,generated from PDF/seed
+r-wc-e40-3,h-E-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-E-6,r-wc-e40-6,25,walk,yes,no,"Go to Accessible toilet, Building E, floor 6","Follow the signs to Accessible toilet, Building E, floor 6 on floor 6.",straight,,,no,generated from PDF/seed
+r-wc-e40-6,h-E-6,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-A-3,r-wc-a17-3,25,walk,yes,no,"Go to Accessible toilet, Building A, floor 3","Follow the signs to Accessible toilet, Building A, floor 3 on floor 3.",straight,,,no,generated from PDF/seed
+r-wc-a17-3,h-A-3,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-B-0,r-wc-b20-0,25,walk,yes,no,"Go to Accessible toilet, Building B, ground floor","Follow the signs to Accessible toilet, Building B, ground floor on ground floor.",straight,,,no,generated from PDF/seed
+r-wc-b20-0,h-B-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-H-0,r-wc-h60-0,25,walk,yes,no,"Go to Accessible toilet, Building H, ground floor","Follow the signs to Accessible toilet, Building H, ground floor on ground floor.",straight,,,no,generated from PDF/seed
+r-wc-h60-0,h-H-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-H-1,r-wc-h60-1,25,walk,yes,no,"Go to Accessible toilet, Building H, floor 1","Follow the signs to Accessible toilet, Building H, floor 1 on floor 1.",straight,,,no,generated from PDF/seed
+r-wc-h60-1,h-H-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-H-2,r-wc-h60-2,25,walk,yes,no,"Go to Accessible toilet, Building H, floor 2","Follow the signs to Accessible toilet, Building H, floor 2 on floor 2.",straight,,,no,generated from PDF/seed
+r-wc-h60-2,h-H-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-TEMPUS-0,r-wc-tempus-0,25,walk,yes,no,"Go to Accessible toilet, Tempus, ground floor","Follow the signs to Accessible toilet, Tempus, ground floor on ground floor.",straight,,,no,generated from PDF/seed
+r-wc-tempus-0,h-TEMPUS-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+g-peace,deck-1,6,walk,yes,no,Enter via the Peace Gate,"Scan your badge or QR code at the badge reader on the right-hand side of the turnstile, then proceed through the turnstile.",turnstile,,,yes,Visual_ideas.pptx
+deck-1,deck-2,70,walk,yes,no,Proceed down the path,Follow the accessible path from the turnstile.|Turn left at the intersection.,turn-left,,,yes,Visual_ideas.pptx
+deck-2,deck-3,45,cross,yes,no,Proceed down the path,Continue straight until you reach the crosswalk.|Cross the road to reach the sidewalk on the other side of the road.,cross,,,yes,Visual_ideas.pptx
+deck-3,d-S1,30,walk,yes,no,Cross the road,Turn right.|Cross the road to reach the sidewalk on the other side of the road.,turn-right,,,yes,Visual_ideas.pptx
+d-S1,in-S1,8,door,yes,no,Enter Building S,"The door to Building S is located on your left-hand side.|At the entrance, there is a badge reader on the right-hand side of the turnstile.|Scan your badge or QR code at the badge reader, then proceed through the turnstile.",door,,,yes,Visual_ideas.pptx
+h-S--1,h-S-0,12,stairs,no,no,Take the stairs,The stairs are located to your left-hand side.|Climb one flight of stairs to arrive at level 0.,stairs-up,,,yes,Visual_ideas.pptx
+h-S-0,h-S-1,24,stairs,no,no,Take the stairs,On your right-hand side there are stairs going up.|Climb two flights of stairs to arrive at level 1.,stairs-up,,,yes,Visual_ideas.pptx
+h-S-1,r-s146,15,walk,yes,no,Turn left,"At the top of the stairs, turn left.|Proceed down the corridor.|The door to room S.146 will be on your left-hand side.",turn-left,,,yes,Visual_ideas.pptx
+g-pregny,d-A15,,walk,no,no,Walk to Door A15,"After entering through Pregny Gate, continue straight. Cross the two consecutive yellow pedestrian paths.|Continue straight and walk down the stairs in front of you.|Enter the A building through door A15, which will be on your right.",straight,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
+in-A15,r-assembly-hall,60,stairs,no,no,Go to the Assembly Hall,"Once inside the building, turn right.|Take staircase 16, which will be on your right, and go up one floor.|The Assembly Hall will be on your left.",stairs-up,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
+in-A15,r-a-concordia-1,40,walk,yes,no,Go to Concordia 1,The Concordia rooms are located on this level.,straight,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
+in-A15,r-a-concordia-2,40,walk,yes,no,Go to Concordia 2,The Concordia rooms are located on this level.,straight,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
+in-A15,r-a-concordia-3,40,walk,yes,no,Go to Concordia 3,The Concordia rooms are located on this level.,straight,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
+in-A15,r-a-concordia-4,40,walk,yes,no,Go to Concordia 4,The Concordia rooms are located on this level.,straight,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
+in-A15,r-a-concordia-5,40,walk,yes,no,Go to Concordia 5,The Concordia rooms are located on this level.,straight,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
+in-A15,r-a-room-xvi,80,lift,yes,no,Go to Room XVI,"Once inside the building, turn right and take Elevator 15, which will be on your left.|Go to the 5th floor.|Room XVI will be on your left.",lift,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
+in-A15,r-a-room-xiv,120,stairs,no,no,Go to Room XIV,"Once inside the building, turn left, go to the end and then turn left.|Continue through the hallway in front of you until you reach staircase 17, which will be on your left.|Go down to floor 1 and continue straight. Room XIV (14) will be on your left.",stairs-down,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
+in-A15,r-a-room-x,110,stairs,no,no,Go to Room X,"Once inside the building, turn right and take staircase 16, which will be on your right. Go up one floor.|Exit staircase 16 to your left, turn left in front of the Assembly Hall and turn left again at the star on the ground.|Follow hallway AB: rooms X to XII (10 to 12) are on your left, in order.",stairs-up,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
+in-A15,r-a-room-xi,110,stairs,no,no,Go to Room XI,"Once inside the building, turn right and take staircase 16, which will be on your right. Go up one floor.|Exit staircase 16 to your left, turn left in front of the Assembly Hall and turn left again at the star on the ground.|Follow hallway AB: rooms X to XII (10 to 12) are on your left, in order.",stairs-up,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
+in-A15,r-a-room-xii,110,stairs,no,no,Go to Room XII,"Once inside the building, turn right and take staircase 16, which will be on your right. Go up one floor.|Exit staircase 16 to your left, turn left in front of the Assembly Hall and turn left again at the star on the ground.|Follow hallway AB: rooms X to XII (10 to 12) are on your left, in order.",stairs-up,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
+d-A18,d-B20,,walk,yes,no,Walk to Door B20,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-B20,d-A18,,walk,yes,no,Walk to Door A18,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A18,d-E39,,walk,yes,no,Walk to Door E39,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-E39,d-A18,,walk,yes,no,Walk to Door A18,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A17,d-E39,,walk,yes,no,Walk to Door E39,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-E39,d-A17,,walk,yes,no,Walk to Door A17,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-D9,d-C6,,walk,yes,no,Walk to Door C6,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-C6,d-D9,,walk,yes,no,Walk to Door D9,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-S1,d-TEMPUS,,walk,yes,no,Walk to Door TEMPUS,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-TEMPUS,d-S1,,walk,yes,no,Walk to Door S1,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A18,d-H60,,walk,yes,no,Walk to Door H60,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-H60,d-A18,,walk,yes,no,Walk to Door A18,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-E40,d-H60,,walk,yes,no,Walk to Door H60,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-H60,d-E40,,walk,yes,no,Walk to Door E40,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-S2,d-TEMPUS,,walk,yes,no,Walk to Door TEMPUS,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-TEMPUS,d-S2,,walk,yes,no,Walk to Door S2,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A15,d-A13,,walk,yes,no,Walk to Door A13,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A13,d-A15,,walk,yes,no,Walk to Door A15,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-E40,d-E39,,walk,yes,no,Walk to Door E39,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-E39,d-E40,,walk,yes,no,Walk to Door E40,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-B20,d-A15,,walk,yes,no,Walk to Door A15,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A15,d-B20,,walk,yes,no,Walk to Door B20,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A18,d-A17,,walk,yes,no,Walk to Door A17,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A17,d-A18,,walk,yes,no,Walk to Door A18,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A17,g-pregny,,walk,yes,no,Walk to Pregny Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+g-pregny,d-A17,,walk,yes,no,Walk to Door A17,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-S1,g-nations,,walk,yes,no,Walk to Nations Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+g-nations,d-S1,,walk,yes,no,Walk to Door S1,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-H60,d-E39,,walk,yes,no,Walk to Door E39,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-E39,d-H60,,walk,yes,no,Walk to Door H60,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+g-peace,d-TEMPUS,,walk,yes,no,Walk to Door TEMPUS,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-TEMPUS,g-peace,,walk,yes,no,Walk to Peace Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-S2,d-S1,,walk,yes,no,Walk to Door S1,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-S1,d-S2,,walk,yes,no,Walk to Door S2,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-S2,g-nations,,walk,yes,no,Walk to Nations Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+g-nations,d-S2,,walk,yes,no,Walk to Door S2,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+g-peace,g-nations,,walk,yes,no,Walk to Nations Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+g-nations,g-peace,,walk,yes,no,Walk to Peace Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-B20,d-A17,,walk,yes,no,Walk to Door A17,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A17,d-B20,,walk,yes,no,Walk to Door B20,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-D9,d-C21,,walk,yes,no,Walk to Door C21,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-C21,d-D9,,walk,yes,no,Walk to Door D9,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-C21,d-A13,,walk,yes,no,Walk to Door A13,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A13,d-C21,,walk,yes,no,Walk to Door C21,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-D9,d-S1,,walk,yes,no,Walk to Door S1,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-S1,d-D9,,walk,yes,no,Walk to Door D9,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-D9,d-A13,,walk,yes,no,Walk to Door A13,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A13,d-D9,,walk,yes,no,Walk to Door D9,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A17,d-A15,,walk,yes,no,Walk to Door A15,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A15,d-A17,,walk,yes,no,Walk to Door A17,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-C6,d-C21,,walk,yes,no,Walk to Door C21,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-C21,d-C6,,walk,yes,no,Walk to Door C6,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-E40,d-A18,,walk,yes,no,Walk to Door A18,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A18,d-E40,,walk,yes,no,Walk to Door E40,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A18,d-A15,,walk,yes,no,Walk to Door A15,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A15,d-A18,,walk,yes,no,Walk to Door A18,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-C6,d-A13,,walk,yes,no,Walk to Door A13,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A13,d-C6,,walk,yes,no,Walk to Door C6,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+d-A13,g-pregny,,walk,yes,no,Walk to Pregny Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
+g-pregny,d-A13,,walk,yes,no,Walk to Door A13,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed

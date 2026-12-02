@@ -1,0 +1,10 @@
+id,name,short_name,address,opening_hours,notes
+grounds,Palais des Nations grounds,Grounds,"Avenue de la Paix 14, 1211 Geneva 10",,"Outdoor paths, gates and bus/tram stops"
+A,Building A,A,,Offices and meeting rooms 8 a.m.-7 p.m. on working days,"Assembly Hall, Concordia rooms, restaurants. Source: UNOG map 2022"
+B,Building B,B,,Library 8:30-17:30; Museum 9:00-17:00; Archives reading room 8:30-17:30,"Library, UN Museum Geneva, Archives. Source: UNOG map 2022"
+C,Building C,C,,,Council Chamber. Source: UNOG map 2022
+D,Building D,D,,,Door D9. Source: UNOG map 2022
+E,Building E,E,,,"Conference rooms XVII-XXVII, bank, shops. Source: UNOG map 2022"
+H,Building H,H,,,Door H60 (Plaza). Floors 0-2 are an ASSUMPTION: confirm
+S,Building S,S,,,"SAFI, medical service, rooms S1-S5. Source: UNOG map 2022"
+TEMPUS,Tempus,Tempus,,Open 8 a.m.-7 p.m. (website),Conference rooms Tempus 1-3

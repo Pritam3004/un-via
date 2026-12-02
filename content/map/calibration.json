@@ -1,0 +1,7 @@
+{
+  "note": "ESTIMATES. anchor_pt is the centre of Building A on the PDF page (points). anchor_lnglat is the Palais coordinate from Wikipedia (46.22667 N, 6.14056 E). metres_per_pt: UNOG says the buildings are 850 m long (Geneva-Lausanne axis); that spans about 990 pt on the PDF. bearing_of_page_right_deg: the long axis runs SW-NE, so page-right is about 50 degrees from north. Calibrate with real GPS points, see docs/MAP.md.",
+  "anchor_pt": [836, 417],
+  "anchor_lnglat": [6.14056, 46.22667],
+  "metres_per_pt": 0.86,
+  "bearing_of_page_right_deg": 50
+}
