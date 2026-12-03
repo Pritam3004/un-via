@@ -1,148 +1,153 @@
 id,building,floor,type,name,lng,lat
-g-peace,grounds,grounds-L0,entrance,Peace Gate,6.1351058,46.2236338
-g-pregny,grounds,grounds-L0,entrance,Pregny Gate,6.1390145,46.2281227
-g-nations,grounds,grounds-L0,entrance,Nations Gate (exit),6.1360381,46.2227266
-d-TEMPUS,grounds,grounds-L0,entrance,Door TEMPUS,6.1354131,46.2241400
-in-TEMPUS,TEMPUS,TEMPUS-L0,junction,Inside Door TEMPUS,6.1354131,46.2241400
-d-A13,grounds,grounds-L0,entrance,Door A13,6.1397504,46.2264788
-in-A13,A,A-L2,junction,Inside Door A13,6.1397504,46.2264788
-d-A15,grounds,grounds-L0,entrance,Door A15,6.1410277,46.2272290
-in-A15,A,A-L2,junction,Inside Door A15,6.1410277,46.2272290
-d-A17,grounds,grounds-L0,entrance,Door A17,6.1416031,46.2275278
-in-A17,A,A-L2,junction,Inside Door A17,6.1416031,46.2275278
-d-A18,grounds,grounds-L0,entrance,Door A18,6.1423772,46.2273805
-in-A18,A,A-L1,junction,Inside Door A18,6.1423772,46.2273805
-d-B20,grounds,grounds-L0,entrance,Door B20,6.1434553,46.2262754
-in-B20,B,B-L1,junction,Inside Door B20,6.1434553,46.2262754
-d-C6,grounds,grounds-L0,entrance,Door C6,6.1396704,46.2254287
-in-C6,C,C-L1,junction,Inside Door C6,6.1396704,46.2254287
-d-C21,grounds,grounds-L0,entrance,Door C21,6.1405739,46.2253845
-in-C21,C,C-L1,junction,Inside Door C21,6.1405739,46.2253845
-d-D9,grounds,grounds-L0,entrance,Door D9,6.1394045,46.2256463
-in-D9,D,D-L0,junction,Inside Door D9,6.1394045,46.2256463
-d-E39,grounds,grounds-L0,entrance,Door E39,6.1430414,46.2282198
-in-E39,E,E-L2,junction,Inside Door E39,6.1430414,46.2282198
-d-E40,grounds,grounds-L0,entrance,Door E40,6.1437330,46.2286148
-in-E40,E,E-L1,junction,Inside Door E40,6.1437330,46.2286148
-d-H60,grounds,grounds-L0,entrance,Door H60,6.1452986,46.2295207
-in-H60,H,H-L1,junction,Inside Door H60,6.1452986,46.2295207
-d-S1,grounds,grounds-L0,entrance,Door S1,6.1366678,46.2240368
-in-S1,S,S-Lm1,junction,Inside Door S1,6.1366678,46.2240368
-d-S2,grounds,grounds-L0,entrance,Door S2,6.1369730,46.2237834
-in-S2,S,S-L0,junction,Inside Door S2,6.1369730,46.2237834
-h-A-0,A,A-L0,junction,A Ground floor hub,6.1406773,46.2265404
-h-A-1,A,A-L1,junction,A Floor 1 hub,6.1406773,46.2265404
-h-A-2,A,A-L2,junction,A Floor 2 hub,6.1406773,46.2265404
-h-A-3,A,A-L3,junction,A Floor 3 hub,6.1406773,46.2265404
-h-A-4,A,A-L4,junction,A Floor 4 hub,6.1406773,46.2265404
-h-A-5,A,A-L5,junction,A Floor 5 hub,6.1406773,46.2265404
-h-A-6,A,A-L6,junction,A Floor 6 hub,6.1406773,46.2265404
-h-A-7,A,A-L7,junction,A Floor 7 hub,6.1406773,46.2265404
-h-A-8,A,A-L8,junction,A Floor 8 hub,6.1406773,46.2265404
-h-B-0,B,B-L0,junction,B Ground floor hub,6.1431326,46.2266295
-h-B-1,B,B-L1,junction,B Floor 1 hub,6.1431326,46.2266295
-h-B-2,B,B-L2,junction,B Floor 2 hub,6.1431326,46.2266295
-h-B-3,B,B-L3,junction,B Floor 3 hub,6.1431326,46.2266295
-h-C-0,C,C-L0,junction,C Ground floor hub,6.1400747,46.2250668
-h-C-1,C,C-L1,junction,C Floor 1 hub,6.1400747,46.2250668
-h-C-2,C,C-L2,junction,C Floor 2 hub,6.1400747,46.2250668
-h-C-3,C,C-L3,junction,C Floor 3 hub,6.1400747,46.2250668
-h-C-4,C,C-L4,junction,C Floor 4 hub,6.1400747,46.2250668
-h-D-0,D,D-L0,junction,D Ground floor hub,6.1389213,46.2256794
-h-E-0,E,E-L0,junction,E Ground floor hub,6.1446409,46.2282435
-h-E-1,E,E-L1,junction,E Floor 1 hub,6.1446409,46.2282435
-h-E-2,E,E-L2,junction,E Floor 2 hub,6.1446409,46.2282435
-h-E-3,E,E-L3,junction,E Floor 3 hub,6.1446409,46.2282435
-h-E-4,E,E-L4,junction,E Floor 4 hub,6.1446409,46.2282435
-h-E-5,E,E-L5,junction,E Floor 5 hub,6.1446409,46.2282435
-h-E-6,E,E-L6,junction,E Floor 6 hub,6.1446409,46.2282435
-h-H-0,H,H-L0,junction,H Ground floor hub,6.1460972,46.2303377
-h-H-1,H,H-L1,junction,H Floor 1 hub,6.1460972,46.2303377
-h-H-2,H,H-L2,junction,H Floor 2 hub,6.1460972,46.2303377
-h-S--1,S,S-Lm1,junction,S Floor -1 hub,6.1384316,46.2243026
-h-S-0,S,S-L0,junction,S Ground floor hub,6.1384316,46.2243026
-h-S-1,S,S-L1,junction,S Floor 1 hub,6.1384316,46.2243026
-h-S-2,S,S-L2,junction,S Floor 2 hub,6.1384316,46.2243026
-h-S-3,S,S-L3,junction,S Floor 3 hub,6.1384316,46.2243026
-h-S-4,S,S-L4,junction,S Floor 4 hub,6.1384316,46.2243026
-h-TEMPUS-0,TEMPUS,TEMPUS-L0,junction,TEMPUS Ground floor hub,6.1354131,46.2241400
-r-a-room-iii,A,A-L1,door,Room III,6.1406773,46.2265404
-r-a-room-v,A,A-L1,door,Room V,6.1406773,46.2265404
-r-a-room-vi,A,A-L3,door,Room VI,6.1406773,46.2265404
-r-a-room-vii,A,A-L3,door,Room VII,6.1406773,46.2265404
-r-a-room-viii,A,A-L3,door,Room VIII,6.1406773,46.2265404
-r-a-room-ix,A,A-L3,door,Room IX,6.1406773,46.2265404
-r-a-room-x,A,A-L3,door,Room X,6.1406773,46.2265404
-r-a-room-xi,A,A-L3,door,Room XI,6.1406773,46.2265404
-r-a-room-xii,A,A-L3,door,Room XII,6.1406773,46.2265404
-r-a-room-xiv,A,A-L1,door,Room XIV,6.1406773,46.2265404
-r-a-room-xv,A,A-L2,door,Room XV,6.1406773,46.2265404
-r-a-room-xvi,A,A-L5,door,Room XVI,6.1406773,46.2265404
-r-a-concordia-1,A,A-L2,door,Concordia 1,6.1406773,46.2265404
-r-a-concordia-2,A,A-L2,door,Concordia 2,6.1406773,46.2265404
-r-a-concordia-3,A,A-L2,door,Concordia 3,6.1406773,46.2265404
-r-a-concordia-4,A,A-L2,door,Concordia 4,6.1406773,46.2265404
-r-a-concordia-5,A,A-L2,door,Concordia 5,6.1406773,46.2265404
-r-assembly-hall,A,A-L3,door,Assembly Hall,6.1406773,46.2265404
-r-c-room-i,C,C-L1,door,Room I,6.1400747,46.2250668
-r-c-room-ii,C,C-L1,door,Room II,6.1400747,46.2250668
-r-c-room-iv,C,C-L3,door,Room IV,6.1400747,46.2250668
-r-council-chamber,C,C-L1,door,Council Chamber,6.1400747,46.2250668
-r-e-room-xvii,E,E-L1,door,Room XVII,6.1446409,46.2282435
-r-e-room-xviii,E,E-L1,door,Room XVIII,6.1446409,46.2282435
-r-e-room-xix,E,E-L3,door,Room XIX,6.1446409,46.2282435
-r-e-room-xx,E,E-L3,door,Room XX,6.1446409,46.2282435
-r-e-room-xxi,E,E-L1,door,Room XXI,6.1446409,46.2282435
-r-e-room-xxii,E,E-L1,door,Room XXII,6.1446409,46.2282435
-r-e-room-xxiii,E,E-L1,door,Room XXIII,6.1446409,46.2282435
-r-e-room-xxiv,E,E-L1,door,Room XXIV,6.1446409,46.2282435
-r-e-room-xxv,E,E-L1,door,Room XXV,6.1446409,46.2282435
-r-e-room-xxvi,E,E-L1,door,Room XXVI,6.1446409,46.2282435
-r-e-room-xxvii,E,E-L1,door,Room XXVII,6.1446409,46.2282435
-r-b-library,B,B-L1,door,Library,6.1431326,46.2266295
-r-b-museum,B,B-L1,door,United Nations Museum Geneva,6.1431326,46.2266295
-r-b-archives,B,B-L3,door,Archives Reading Room,6.1431326,46.2266295
-r-s-room-s1,S,S-L0,door,Room S1,6.1384316,46.2243026
-r-s-room-s2,S,S-L3,door,Room S2,6.1384316,46.2243026
-r-s-room-s3,S,S-L3,door,Room S3,6.1384316,46.2243026
-r-s-room-s4,S,S-L3,door,Room S4,6.1384316,46.2243026
-r-s-room-s5,S,S-L4,door,Room S5,6.1384316,46.2243026
-r-tempus-1,TEMPUS,TEMPUS-L0,door,Tempus 1,6.1354131,46.2241400
-r-tempus-2,TEMPUS,TEMPUS-L0,door,Tempus 2,6.1354131,46.2241400
-r-tempus-3,TEMPUS,TEMPUS-L0,door,Tempus 3,6.1354131,46.2241400
-r-s146,S,S-L1,door,Room S.146,6.1384316,46.2243026
-r-svc-safi-shop-post-office,S,S-Lm1,door,SAFI Shop / Post Office,6.1384316,46.2243026
-r-svc-medical-service,S,S-L1,door,Medical Service,6.1384316,46.2243026
-r-svc-press-bar,C,C-L0,door,Press Bar,6.1400747,46.2250668
-r-svc-salon-suisse,C,C-L3,door,Salon Suisse,6.1400747,46.2250668
-r-svc-cafeteria,A,A-L0,door,Cafeteria,6.1406773,46.2265404
-r-svc-delegates-restaurant,A,A-L8,door,Delegates Restaurant,6.1406773,46.2265404
-r-svc-concordia-bar,A,A-L2,door,Concordia Bar,6.1406773,46.2265404
-r-svc-guided-tours-un-stamps,E,E-L2,door,Guided Tours / UN Stamps,6.1446409,46.2282435
-r-svc-bookshop-souvenirs,E,E-L2,door,Bookshop / Souvenirs,6.1446409,46.2282435
-r-svc-serpent-bar-pasta-corner,E,E-L1,door,Serpent Bar / Pasta Corner,6.1446409,46.2282435
-r-svc-ubs-bank-unfcu-bank,E,E-L2,door,UBS Bank / UNFCU Bank,6.1446409,46.2282435
-r-svc-palette-bar,E,E-L6,door,Palette Bar,6.1446409,46.2282435
-r-svc-grab-n-go,H,H-L2,door,Grab 'n' Go,6.1460972,46.2303377
-r-svc-client-support-centre,H,H-L1,door,Client Support Centre,6.1460972,46.2303377
-r-wc-a15-0,A,A-L0,door,"Accessible toilet, Building A, ground floor",6.1406773,46.2265404
-r-wc-a13-2,A,A-L2,door,"Accessible toilet, Building A, floor 2",6.1406773,46.2265404
-r-wc-a13-3,A,A-L3,door,"Accessible toilet, Building A, floor 3",6.1406773,46.2265404
-r-wc-a13-5,A,A-L5,door,"Accessible toilet, Building A, floor 5",6.1406773,46.2265404
-r-wc-c6-0,C,C-L0,door,"Accessible toilet, Building C, ground floor",6.1400747,46.2250668
-r-wc-c6-1,C,C-L1,door,"Accessible toilet, Building C, floor 1",6.1400747,46.2250668
-r-wc-c6-2,C,C-L2,door,"Accessible toilet, Building C, floor 2",6.1400747,46.2250668
-r-wc-c6-3,C,C-L3,door,"Accessible toilet, Building C, floor 3",6.1400747,46.2250668
-r-wc-c6-4,C,C-L4,door,"Accessible toilet, Building C, floor 4",6.1400747,46.2250668
-r-wc-e40-1,E,E-L1,door,"Accessible toilet, Building E, floor 1",6.1446409,46.2282435
-r-wc-e40-3,E,E-L3,door,"Accessible toilet, Building E, floor 3",6.1446409,46.2282435
-r-wc-e40-6,E,E-L6,door,"Accessible toilet, Building E, floor 6",6.1446409,46.2282435
-r-wc-a17-3,A,A-L3,door,"Accessible toilet, Building A, floor 3",6.1406773,46.2265404
-r-wc-b20-0,B,B-L0,door,"Accessible toilet, Building B, ground floor",6.1431326,46.2266295
-r-wc-h60-0,H,H-L0,door,"Accessible toilet, Building H, ground floor",6.1460972,46.2303377
-r-wc-h60-1,H,H-L1,door,"Accessible toilet, Building H, floor 1",6.1460972,46.2303377
-r-wc-h60-2,H,H-L2,door,"Accessible toilet, Building H, floor 2",6.1460972,46.2303377
-r-wc-tempus-0,TEMPUS,TEMPUS-L0,door,"Accessible toilet, Tempus, ground floor",6.1354131,46.2241400
-deck-1,grounds,grounds-L0,junction,Path 1,6.1354963,46.2237346
-deck-2,grounds,grounds-L0,junction,Path 2,6.1358868,46.2238353
-deck-3,grounds,grounds-L0,junction,Path 3,6.1363554,46.2239562
+g-peace,grounds,grounds-L0,entrance,Peace Gate,6.1385866,46.2236020
+g-pregny,grounds,grounds-L0,entrance,Pregny Gate,6.1390357,46.2271366
+g-nations,grounds,grounds-L0,entrance,Nations Gate (exit),6.1395329,46.2232513
+d-TEMPUS,grounds,grounds-L0,entrance,Door TEMPUS,6.1384030,46.2239039
+in-TEMPUS,TEMPUS,TEMPUS-L0,junction,Inside Door TEMPUS,6.1384030,46.2239039
+d-A13,grounds,grounds-L0,entrance,Door A13,6.1404017,46.2262012
+in-A13,A,A-L2,junction,Inside Door A13,6.1404017,46.2262012
+d-A15,grounds,grounds-L0,entrance,Door A15,6.1408300,46.2269210
+in-A15,A,A-L2,junction,Inside Door A15,6.1408300,46.2269210
+d-A17,grounds,grounds-L0,entrance,Door A17,6.1409837,46.2271967
+in-A17,A,A-L2,junction,Inside Door A17,6.1409837,46.2271967
+d-A18,grounds,grounds-L0,entrance,Door A18,6.1413290,46.2271871
+in-A18,A,A-L1,junction,Inside Door A18,6.1413290,46.2271871
+d-B20,grounds,grounds-L0,entrance,Door B20,6.1423896,46.2269743
+in-B20,B,B-L1,junction,Inside Door B20,6.1423896,46.2269743
+d-C6,grounds,grounds-L0,entrance,Door C6,6.1407734,46.2255567
+in-C6,C,C-L1,junction,Inside Door C6,6.1407734,46.2255567
+d-C21,grounds,grounds-L0,entrance,Door C21,6.1411632,46.2256600
+in-C21,C,C-L1,junction,Inside Door C21,6.1411632,46.2256600
+d-D9,grounds,grounds-L0,entrance,Door D9,6.1403441,46.2257476
+in-D9,D,D-L0,junction,Inside Door D9,6.1403441,46.2257476
+d-E39,grounds,grounds-L0,entrance,Door E39,6.1415706,46.2277140
+in-E39,E,E-L2,junction,Inside Door E39,6.1415706,46.2277140
+d-E40,grounds,grounds-L0,entrance,Door E40,6.1418754,46.2282259
+in-E40,E,E-L1,junction,Inside Door E40,6.1418754,46.2282259
+d-H60,grounds,grounds-L0,entrance,Door H60,6.1421618,46.2292713
+in-H60,H,H-L1,junction,Inside Door H60,6.1421618,46.2292713
+d-S1,grounds,grounds-L0,entrance,Door S1,6.1394692,46.2242092
+in-S1,S,S-Lm1,junction,Inside Door S1,6.1394692,46.2242092
+d-S2,grounds,grounds-L0,entrance,Door S2,6.1398825,46.2240893
+in-S2,S,S-L0,junction,Inside Door S2,6.1398825,46.2240893
+h-A-0,A,A-L0,junction,A Ground floor hub,6.1406611,46.2265205
+h-A-1,A,A-L1,junction,A Floor 1 hub,6.1406611,46.2265205
+h-A-2,A,A-L2,junction,A Floor 2 hub,6.1406611,46.2265205
+h-A-3,A,A-L3,junction,A Floor 3 hub,6.1406611,46.2265205
+h-A-4,A,A-L4,junction,A Floor 4 hub,6.1406611,46.2265205
+h-A-5,A,A-L5,junction,A Floor 5 hub,6.1406611,46.2265205
+h-A-6,A,A-L6,junction,A Floor 6 hub,6.1406611,46.2265205
+h-A-7,A,A-L7,junction,A Floor 7 hub,6.1406611,46.2265205
+h-A-8,A,A-L8,junction,A Floor 8 hub,6.1406611,46.2265205
+h-B-0,B,B-L0,junction,B Ground floor hub,6.1420186,46.2271111
+h-B-1,B,B-L1,junction,B Floor 1 hub,6.1420186,46.2271111
+h-B-2,B,B-L2,junction,B Floor 2 hub,6.1420186,46.2271111
+h-B-3,B,B-L3,junction,B Floor 3 hub,6.1420186,46.2271111
+h-C-0,C,C-L0,junction,C Ground floor hub,6.1410782,46.2254429
+h-C-1,C,C-L1,junction,C Floor 1 hub,6.1410782,46.2254429
+h-C-2,C,C-L2,junction,C Floor 2 hub,6.1410782,46.2254429
+h-C-3,C,C-L3,junction,C Floor 3 hub,6.1410782,46.2254429
+h-C-4,C,C-L4,junction,C Floor 4 hub,6.1410782,46.2254429
+h-D-0,D,D-L0,junction,D Ground floor hub,6.1401845,46.2256379
+h-E-0,E,E-L0,junction,E Ground floor hub,6.1422966,46.2281871
+h-E-1,E,E-L1,junction,E Floor 1 hub,6.1422966,46.2281871
+h-E-2,E,E-L2,junction,E Floor 2 hub,6.1422966,46.2281871
+h-E-3,E,E-L3,junction,E Floor 3 hub,6.1422966,46.2281871
+h-E-4,E,E-L4,junction,E Floor 4 hub,6.1422966,46.2281871
+h-E-5,E,E-L5,junction,E Floor 5 hub,6.1422966,46.2281871
+h-E-6,E,E-L6,junction,E Floor 6 hub,6.1422966,46.2281871
+h-H-0,H,H-L0,junction,H Ground floor hub,6.1424614,46.2299378
+h-H-1,H,H-L1,junction,H Floor 1 hub,6.1424614,46.2299378
+h-H-2,H,H-L2,junction,H Floor 2 hub,6.1424614,46.2299378
+h-S--1,S,S-Lm1,junction,S Floor -1 hub,6.1401927,46.2245645
+h-S-0,S,S-L0,junction,S Ground floor hub,6.1401927,46.2245645
+h-S-1,S,S-L1,junction,S Floor 1 hub,6.1401927,46.2245645
+h-S-2,S,S-L2,junction,S Floor 2 hub,6.1401927,46.2245645
+h-S-3,S,S-L3,junction,S Floor 3 hub,6.1401927,46.2245645
+h-S-4,S,S-L4,junction,S Floor 4 hub,6.1401927,46.2245645
+h-TEMPUS-0,TEMPUS,TEMPUS-L0,junction,TEMPUS Ground floor hub,6.1385888,46.2238486
+h-PREGNY-0,PREGNY,PREGNY-L0,junction,PREGNY Ground floor hub,6.1391240,46.2272044
+h-PREGNY-1,PREGNY,PREGNY-L1,junction,PREGNY Floor 1 hub,6.1391240,46.2272044
+in-PREGNY,PREGNY,PREGNY-L0,junction,Inside the Pregny Gate building,6.1391240,46.2272044
+r-a-room-iii,A,A-L1,door,Room III,6.1406611,46.2265205
+r-a-room-v,A,A-L1,door,Room V,6.1406611,46.2265205
+r-a-room-vi,A,A-L3,door,Room VI,6.1406611,46.2265205
+r-a-room-vii,A,A-L3,door,Room VII,6.1406611,46.2265205
+r-a-room-viii,A,A-L3,door,Room VIII,6.1406611,46.2265205
+r-a-room-ix,A,A-L3,door,Room IX,6.1406611,46.2265205
+r-a-room-x,A,A-L3,door,Room X,6.1406611,46.2265205
+r-a-room-xi,A,A-L3,door,Room XI,6.1406611,46.2265205
+r-a-room-xii,A,A-L3,door,Room XII,6.1406611,46.2265205
+r-a-room-xiv,A,A-L1,door,Room XIV,6.1406611,46.2265205
+r-a-room-xv,A,A-L2,door,Room XV,6.1406611,46.2265205
+r-a-room-xvi,A,A-L5,door,Room XVI,6.1406611,46.2265205
+r-a-concordia-1,A,A-L2,door,Concordia 1,6.1406611,46.2265205
+r-a-concordia-2,A,A-L2,door,Concordia 2,6.1406611,46.2265205
+r-a-concordia-3,A,A-L2,door,Concordia 3,6.1406611,46.2265205
+r-a-concordia-4,A,A-L2,door,Concordia 4,6.1406611,46.2265205
+r-a-concordia-5,A,A-L2,door,Concordia 5,6.1406611,46.2265205
+r-assembly-hall,A,A-L3,door,Assembly Hall,6.1406611,46.2265205
+r-c-room-i,C,C-L1,door,Room I,6.1410782,46.2254429
+r-c-room-ii,C,C-L1,door,Room II,6.1410782,46.2254429
+r-c-room-iv,C,C-L3,door,Room IV,6.1410782,46.2254429
+r-council-chamber,C,C-L1,door,Council Chamber,6.1410782,46.2254429
+r-e-room-xvii,E,E-L1,door,Room XVII,6.1422966,46.2281871
+r-e-room-xviii,E,E-L1,door,Room XVIII,6.1422966,46.2281871
+r-e-room-xix,E,E-L3,door,Room XIX,6.1422966,46.2281871
+r-e-room-xx,E,E-L3,door,Room XX,6.1422966,46.2281871
+r-e-room-xxi,E,E-L1,door,Room XXI,6.1422966,46.2281871
+r-e-room-xxii,E,E-L1,door,Room XXII,6.1422966,46.2281871
+r-e-room-xxiii,E,E-L1,door,Room XXIII,6.1422966,46.2281871
+r-e-room-xxiv,E,E-L1,door,Room XXIV,6.1422966,46.2281871
+r-e-room-xxv,E,E-L1,door,Room XXV,6.1422966,46.2281871
+r-e-room-xxvi,E,E-L1,door,Room XXVI,6.1422966,46.2281871
+r-e-room-xxvii,E,E-L1,door,Room XXVII,6.1422966,46.2281871
+r-b-library,B,B-L1,door,Library,6.1420186,46.2271111
+r-b-museum,B,B-L1,door,United Nations Museum Geneva,6.1420186,46.2271111
+r-b-archives,B,B-L3,door,Archives Reading Room,6.1420186,46.2271111
+r-s-room-s1,S,S-L0,door,Room S1,6.1401927,46.2245645
+r-s-room-s2,S,S-L3,door,Room S2,6.1401927,46.2245645
+r-s-room-s3,S,S-L3,door,Room S3,6.1401927,46.2245645
+r-s-room-s4,S,S-L3,door,Room S4,6.1401927,46.2245645
+r-s-room-s5,S,S-L4,door,Room S5,6.1401927,46.2245645
+r-tempus-1,TEMPUS,TEMPUS-L0,door,Tempus 1,6.1385888,46.2238486
+r-tempus-2,TEMPUS,TEMPUS-L0,door,Tempus 2,6.1385888,46.2238486
+r-tempus-3,TEMPUS,TEMPUS-L0,door,Tempus 3,6.1385888,46.2238486
+r-s146,S,S-L1,door,Room S.146,6.1401927,46.2245645
+r-svc-safi-shop-post-office,S,S-Lm1,door,SAFI Shop / Post Office,6.1401927,46.2245645
+r-svc-medical-service,S,S-L1,door,Medical Service,6.1401927,46.2245645
+r-svc-press-bar,C,C-L0,door,Press Bar,6.1410782,46.2254429
+r-svc-salon-suisse,C,C-L3,door,Salon Suisse,6.1410782,46.2254429
+r-svc-cafeteria,A,A-L0,door,Cafeteria,6.1406611,46.2265205
+r-svc-delegates-restaurant,A,A-L8,door,Delegates Restaurant,6.1406611,46.2265205
+r-svc-concordia-bar,A,A-L2,door,Concordia Bar,6.1406611,46.2265205
+r-svc-guided-tours-un-stamps,E,E-L2,door,Guided Tours / UN Stamps,6.1422966,46.2281871
+r-svc-bookshop-souvenirs,E,E-L2,door,Bookshop / Souvenirs,6.1422966,46.2281871
+r-svc-serpent-bar-pasta-corner,E,E-L1,door,Serpent Bar / Pasta Corner,6.1422966,46.2281871
+r-svc-ubs-bank-unfcu-bank,E,E-L2,door,UBS Bank / UNFCU Bank,6.1422966,46.2281871
+r-svc-palette-bar,E,E-L6,door,Palette Bar,6.1422966,46.2281871
+r-svc-grab-n-go,H,H-L2,door,Grab 'n' Go,6.1424614,46.2299378
+r-svc-client-support-centre,H,H-L1,door,Client Support Centre,6.1424614,46.2299378
+r-wc-a15-0,A,A-L0,door,"Accessible toilet, Building A, ground floor",6.1406611,46.2265205
+r-wc-a13-2,A,A-L2,door,"Accessible toilet, Building A, floor 2",6.1406611,46.2265205
+r-wc-a13-3,A,A-L3,door,"Accessible toilet, Building A, floor 3",6.1406611,46.2265205
+r-wc-a13-5,A,A-L5,door,"Accessible toilet, Building A, floor 5",6.1406611,46.2265205
+r-wc-c6-0,C,C-L0,door,"Accessible toilet, Building C, ground floor",6.1410782,46.2254429
+r-wc-c6-1,C,C-L1,door,"Accessible toilet, Building C, floor 1",6.1410782,46.2254429
+r-wc-c6-2,C,C-L2,door,"Accessible toilet, Building C, floor 2",6.1410782,46.2254429
+r-wc-c6-3,C,C-L3,door,"Accessible toilet, Building C, floor 3",6.1410782,46.2254429
+r-wc-c6-4,C,C-L4,door,"Accessible toilet, Building C, floor 4",6.1410782,46.2254429
+r-wc-e40-1,E,E-L1,door,"Accessible toilet, Building E, floor 1",6.1422966,46.2281871
+r-wc-e40-3,E,E-L3,door,"Accessible toilet, Building E, floor 3",6.1422966,46.2281871
+r-wc-e40-6,E,E-L6,door,"Accessible toilet, Building E, floor 6",6.1422966,46.2281871
+r-wc-a17-3,A,A-L3,door,"Accessible toilet, Building A, floor 3",6.1406611,46.2265205
+r-wc-b20-0,B,B-L0,door,"Accessible toilet, Building B, ground floor",6.1420186,46.2271111
+r-wc-h60-0,H,H-L0,door,"Accessible toilet, Building H, ground floor",6.1424614,46.2299378
+r-wc-h60-1,H,H-L1,door,"Accessible toilet, Building H, floor 1",6.1424614,46.2299378
+r-wc-h60-2,H,H-L2,door,"Accessible toilet, Building H, floor 2",6.1424614,46.2299378
+r-wc-tempus-0,TEMPUS,TEMPUS-L0,door,"Accessible toilet, Tempus, ground floor",6.1385888,46.2238486
+r-wc-pregny-gate-0,PREGNY,PREGNY-L0,door,"Accessible toilet, Pregny Gate building, ground floor",6.1391240,46.2272044
+r-wc-pregny-gate-1,PREGNY,PREGNY-L1,door,"Accessible toilet, Pregny Gate building, floor 1",6.1391240,46.2272044
+deck-1,grounds,grounds-L0,junction,Path 1,6.1388073,46.2237538
+deck-2,grounds,grounds-L0,junction,Path 2,6.1390279,46.2239056
+deck-3,grounds,grounds-L0,junction,Path 3,6.1392927,46.2240878

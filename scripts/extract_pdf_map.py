@@ -51,7 +51,7 @@ for bid, name, c, ratio, h in MAIN:
         feats.append({'type': 'Feature', 'properties': {'kind': 'building', 'id': bid, 'name': name, 'part': k, 'height': h, 'color': '#' + ''.join('%02x' % int(v * 255) for v in c)}, 'geometry': {'type': 'Polygon', 'coordinates': [[geo(*q) for q in ring(o)]]}})
 
 # Other (grey) buildings: matched by position/size, named from the map labels.
-OTHER = [((230, 353, 88, 33), 'TEMPUS', 'Tempus', 12), ((859, 173, 35, 95), 'pregny-pavilion', 'Pregny Gate building', 6), ((1212, 39, 186, 52), 'annexes-bocage', 'Annexes Le Bocage', 10),
+OTHER = [((230, 353, 88, 33), 'TEMPUS', 'Tempus', 12), ((859, 173, 35, 95), 'PREGNY', 'Pregny Gate building', 6), ((1212, 39, 186, 52), 'annexes-bocage', 'Annexes Le Bocage', 10),
          ((1172, 213, 85, 31), 'villa-bocage', 'Villa Le Bocage', 8), ((1407, 208, 24, 33), 'villa-fenetre', 'Villa La Fenêtre', 8), ((45, 241, 43, 36), 'villa-feuillantines', 'Villa Les Feuillantines', 8),
          ((1564, 503, 56, 63), 'dependance-pelouse', 'Dépendance La Pelouse', 8), ((431, 656, 184, 69), 'mail-centre', 'Mail Centre', 8), ((1314, 644, 218, 51), 'villa-pelouse', 'Villa La Pelouse', 8)]
 for (x, y, w, h), bid, name, ht in OTHER:
@@ -59,6 +59,16 @@ for (x, y, w, h), bid, name, ht in OTHER:
     if o: feats.append({'type': 'Feature', 'properties': {'kind': 'building', 'id': bid, 'name': name, 'part': 0, 'height': ht, 'color': '#c9d1d9'}, 'geometry': {'type': 'Polygon', 'coordinates': [[geo(*q) for q in ring(o)]]}})
     else: print('WARN: shape not found for', name)
 
+# Real footprints: where an OpenStreetMap building clearly matches a PDF building, use its exact outline (see docs/MAP.md)
+import os
+OSMF = {'E': 'way/583876551', 'H': 'relation/11635903', 'TEMPUS': 'way/952329107', 'annexes-bocage': 'way/72569783', 'PREGNY': 'way/71943006'}
+if os.path.exists('content/map/osm-buildings.geojson'):
+    osm = {f['id']: f for f in json.load(open('content/map/osm-buildings.geojson'))['features']}
+    for bid, oid in OSMF.items():
+        old = next((f for f in feats if f['properties']['kind'] == 'building' and f['properties']['id'] == bid and f['properties']['part'] == 0), None)
+        if not old or oid not in osm: continue
+        g = osm[oid]['geometry']; geom = g if g['type'] == 'Polygon' else {'type': 'Polygon', 'coordinates': max(g['coordinates'], key=lambda c: len(c[0]))}
+        feats[feats.index(old)] = {'type': 'Feature', 'properties': {**old['properties'], 'source': 'OpenStreetMap ' + oid}, 'geometry': geom}
 pt = lambda x, y: {'type': 'Point', 'coordinates': geo(x, y)}
 def add(kind, props, x, y): feats.append({'type': 'Feature', 'properties': {'kind': kind, **props}, 'geometry': pt(x, y)})
 

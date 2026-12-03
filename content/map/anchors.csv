@@ -1,0 +1,20 @@
+# Measured positions win over everything. Fill lng and lat (decimal degrees, WGS84) for any door or gate that is in the wrong place.
+# How: open the place in Google Maps (satellite), right-click the exact spot, click the coordinates at the top of the menu: it copies "lat, lng". Mind the order: this file wants lng first.
+id,name,estimated_lng,estimated_lat,how_estimated,lng,lat,note
+A18,Door A18,6.1413290,46.2271871,"building fit, snapped to wall: CONFIRM",,,
+A15,Door A15,6.1408300,46.2269210,"building fit, snapped to wall: CONFIRM",,,
+A13,Door A13,6.1404017,46.2262012,"building fit, snapped to wall: CONFIRM",,,
+C6,Door C6,6.1407734,46.2255567,"building fit, snapped to wall: CONFIRM",,,
+C21,Door C21,6.1411632,46.2256600,"building fit, snapped to wall: CONFIRM",,,
+D9,Door D9,6.1403441,46.2257476,"building fit, snapped to wall: CONFIRM",,,
+E39,Door E39,6.1415706,46.2277140,OpenStreetMap entrance,,,
+B20,Door B20,6.1423896,46.2269743,OpenStreetMap entrance,,,
+A17,Door A17,6.1409837,46.2271967,OpenStreetMap entrance,,,
+E40,Door E40,6.1418754,46.2282259,OpenStreetMap entrance,,,
+H60,Door H60,6.1421618,46.2292713,"building fit, snapped to wall: CONFIRM",,,
+S1,Door S1,6.1394692,46.2242092,"building fit, snapped to wall: CONFIRM",,,
+S2,Door S2,6.1398825,46.2240893,"building fit, snapped to wall: CONFIRM",,,
+peace,Gate peace,6.1385866,46.2236020,PDF position (unconfirmed),,,
+pregny,Gate pregny,6.1390357,46.2271366,OpenStreetMap gate,,,
+nations-exit,Gate nations-exit,6.1395329,46.2232513,PDF position (unconfirmed),,,
+TEMPUS,Door TEMPUS,6.1384030,46.2239039,"building fit, snapped to wall: CONFIRM",,,

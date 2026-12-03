@@ -12,7 +12,8 @@ export const S = {
   noAccessible: 'There is no accessible route for this start and destination yet. Please ask the reception desk for help.',
   overview: 'Route steps', steps: 'Show route steps', mapShow: 'Show 3D map', mapTitle: 'Campus map', mapAria: '3D map of the Palais des Nations. The route steps are also available as text.',
   mapMissing: 'The map data could not be loaded.', mapFail: 'The 3D map is not available on this device. Use the route steps instead.', layers: 'Map layers',
-  mapNote: 'Approximate map drawn from the UNOG visitor map. Positions can be off by tens of metres.',
+  floors: 'Floors', allFloors: 'All', floorHint: 'Pick a floor to cut away the floors above it. Pins show the floor they are on.',
+  mapNote: 'Buildings and paths are from OpenStreetMap. Door and gate positions are being checked on site and can still be off by a few metres.',
   gToilets: 'Accessible toilets', gRooms: 'Conference rooms', gServices: 'Services', gDoors: 'Doors and gates', gTransport: 'Transport', gSmoking: 'Smoking shelters',
   nearestWc: 'Nearest accessible toilet', unverified: 'Unverified directions', unverifiedText: 'Some of these directions have not been checked on site. Follow the signs and ask Security if unsure.', updated: 'Content updated', offline: 'Works offline once opened.', stepFree: 'Step-free access', chooseBoth: 'Choose a start and a destination to begin.',
 } as const;

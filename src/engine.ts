@@ -63,6 +63,7 @@ export function plan(c: Content, fromRoom: string, toRoom: string, profile: Prof
     const node = c.nodes.find((n) => n.id === e.to)!;
     steps.push({ title: e.title, text: e.text, icon: e.icon, image: e.image, alt: e.alt, where: where(c, node.floor), meters: Math.round(carry), verified: e.verified, at: node.lng != null ? [node.lng, node.lat!] : undefined }); carry = 0;
   }
+  if (carry && steps.length) steps[steps.length - 1].meters += Math.round(carry); // trailing silent connectors: no distance is lost
   return { steps, nodes: ids, meters: Math.round(path.reduce((s, e) => s + e.distance, 0)), seconds: Math.round(best.get(b)!), verified: steps.every((x) => x.verified) };
 }
 

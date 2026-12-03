@@ -26,12 +26,13 @@ BUILD = [('grounds', 'Palais des Nations grounds', 'Grounds', 'Avenue de la Paix
          ('C', 'Building C', 'C', '', '', 'Council Chamber. Source: UNOG map 2022'), ('D', 'Building D', 'D', '', '', 'Door D9. Source: UNOG map 2022'),
          ('E', 'Building E', 'E', '', '', 'Conference rooms XVII-XXVII, bank, shops. Source: UNOG map 2022'),
          ('H', 'Building H', 'H', '', '', 'Door H60 (Plaza). Floors 0-2 are an ASSUMPTION: confirm'), ('S', 'Building S', 'S', '', '', 'SAFI, medical service, rooms S1-S5. Source: UNOG map 2022'),
-         ('TEMPUS', 'Tempus', 'Tempus', '', 'Open 8 a.m.-7 p.m. (website)', 'Conference rooms Tempus 1-3')]
-LEVELS = {'grounds': [0], 'A': range(0, 9), 'B': range(0, 4), 'C': range(0, 5), 'D': [0], 'E': range(0, 7), 'H': range(0, 3), 'S': range(-1, 5), 'TEMPUS': [0]}
+         ('TEMPUS', 'Tempus', 'Tempus', '', 'Open 8 a.m.-7 p.m. (website)', 'Conference rooms Tempus 1-3'),
+         ('PREGNY', 'Pregny Gate building', 'Pregny Gate', 'Avenue de la Paix 14', 'Visitors 8 a.m.-5 p.m. on working days', 'Reception and accreditation. Floors 0-1 and a lift are ASSUMED from the accessible toilets list (PDF: Main entrance)')]
+LEVELS = {'grounds': [0], 'A': range(0, 9), 'B': range(0, 4), 'C': range(0, 5), 'D': [0], 'E': range(0, 7), 'H': range(0, 3), 'S': range(-1, 5), 'TEMPUS': [0], 'PREGNY': [0, 1]}
 DOORB = {'TEMPUS': 'TEMPUS', 'A13': 'A', 'A15': 'A', 'A17': 'A', 'A18': 'A', 'B20': 'B', 'C6': 'C', 'C21': 'C', 'D9': 'D', 'E39': 'E', 'E40': 'E', 'H60': 'H', 'S1': 'S', 'S2': 'S'}
 DOORL = {'TEMPUS': 0, 'A13': 2, 'A15': 2, 'A17': 2, 'A18': 1, 'B20': 1, 'C6': 1, 'C21': 1, 'D9': 0, 'E39': 2, 'E40': 1, 'H60': 1, 'S1': -1, 'S2': 0}   # entrance floor: from the PDF tables and website directions; to verify
 ACCDOOR = {'C6', 'A15', 'H60'}           # PDF 2022: C6, A15, E40, H60. Website now: E40 closed; A11/H60 accessible. Only doors in both sources' spirit are kept.
-LIFTB = {'A', 'C', 'E', 'H'}             # buildings with accessible toilets on upper floors, so a lift is ASSUMED
+LIFTB = {'A', 'C', 'E', 'H', 'PREGNY'}             # buildings with accessible toilets on upper floors, so a lift is ASSUMED
 DNOTE = {'S1': 'Public door, open 8 a.m.-6 p.m. (website)', 'E40': 'Listed as closed on the website: check', 'H60': 'Electronic access control (badge)', 'A13': 'Guided tours service: Concordia Hall, 2nd floor of Building A', 'A15': 'Guided tours service: Concordia Hall, 2nd floor of Building A'}
 
 DOORP['TEMPUS'] = centroid('TEMPUS')
@@ -51,6 +52,10 @@ for d, b in DOORB.items():
 for b, lv in LEVELS.items():
     if b != 'grounds':
         for l in lv: node(f'h-{b}-{l}', b, fid(b, l), 'junction', f'{b} {lab(l)} hub', centroid(b))
+
+node('in-PREGNY', 'PREGNY', fid('PREGNY', 0), 'junction', 'Inside the Pregny Gate building', centroid('PREGNY'))
+edge('g-pregny', 'in-PREGNY', None, 'door', True, 'Enter the Pregny Gate building', ['Reception and accreditation are here.'], 'door'); edge('in-PREGNY', 'g-pregny', None, 'door', True)
+edge('in-PREGNY', 'h-PREGNY-0', 5, 'walk', True); edge('h-PREGNY-0', 'in-PREGNY', 5, 'walk', True)
 
 # --- gates and doors as selectable places
 rooms += [['peace-gate', 'grounds', 'grounds-L0', '', 'Peace Gate', 'Gate', '', 'yes', 'entrance|Place des Nations', 'g-peace', 'yes', 'yes', 'Visitors and delegates 8 a.m.-5 p.m. weekdays; badge holders 7:30 a.m.-7:30 p.m. (website)'],
@@ -81,7 +86,7 @@ SERV = [(1, 'SAFI Shop / Post Office', 'S', -1, 'Shop', 'S1'), (2, 'Medical Serv
         (9, 'Bookshop / Souvenirs', 'E', 2, 'Shop', 'E40'), (10, 'Serpent Bar / Pasta Corner', 'E', 1, 'Food & drink', 'E40'), (11, 'UBS Bank / UNFCU Bank', 'E', 2, 'Bank', 'E40'), (12, 'Palette Bar', 'E', 6, 'Food & drink', 'E40'),
         (13, "Grab 'n' Go", 'H', 2, 'Food & drink', 'H60'), (14, 'Client Support Centre', 'H', 1, 'Service', 'H60')]
 for n, nm, b, l, typ, door in SERV: room(f'svc-{slug(nm)}', b, l, f'#{n}', nm, typ, 'service', f'Map pin {n}. Nearest door: {door}')
-TOIL = [('A15', 'A', [0], 'near the Cafeteria'), ('A13', 'A', [2, 3, 5], ''), ('C6', 'C', [0, 1, 2, 3, 4], ''), ('E40', 'E', [1, 3, 6], ''), ('A17', 'A', [3], ''), ('B20', 'B', [0], ''), ('H60', 'H', [0, 1, 2], 'all floors (floor numbers assumed)'), ('TEMPUS', 'TEMPUS', [0], '')]
+TOIL = [('A15', 'A', [0], 'near the Cafeteria'), ('A13', 'A', [2, 3, 5], ''), ('C6', 'C', [0, 1, 2, 3, 4], ''), ('E40', 'E', [1, 3, 6], ''), ('A17', 'A', [3], ''), ('B20', 'B', [0], ''), ('H60', 'H', [0, 1, 2], 'all floors (floor numbers assumed)'), ('TEMPUS', 'TEMPUS', [0], ''), ('PREGNY-GATE', 'PREGNY', [0, 1], 'at the main entrance (Pregny Gate)')]
 for door, b, ls, nt in TOIL:
     for l in ls: room(f'wc-{slug(door)}-{l}', b, l, '', f'Accessible toilet, {BUILD[[x[0] for x in BUILD].index(b)][1]}, {lab(l).lower()}', 'Toilet', 'toilet|WC|restroom|bathroom|accessible toilet', f'Listed under Door {door} {nt}'.strip(), start='no')
 
@@ -159,9 +164,9 @@ RB = {r[0]: r for r in rooms}
 LABEL = {**{n: f'a-room-{n.lower()}' for n in ['III', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIV', 'XV', 'XVI']}, **{n: f'c-room-{n.lower()}' for n in ['I', 'II', 'IV']},
          **{n: f'e-room-{n.lower()}' for n in ['XVII', 'XVIII', 'XIX', 'XX', 'XXI', 'XXII', 'XXIII', 'XXIV', 'XXV', 'XXVI', 'XXVII']}, **{f'S{k}': f's-room-s{k}' for k in range(1, 6)}, 'CONCORDIA': 'a-concordia-1', 'TEMPUS': 'tempus-1'}
 SHORT = {'CONCORDIA': 'Concordia 1-5', 'TEMPUS': 'Tempus 1-3'}
-flo = {f[0]: f[3] for f in floors}
+flo = {f[0]: f[3] for f in floors}; LV = {f[0]: f[2] for f in floors}
 def roompin(rid, label, ll, approx=False):
-    r = RB[rid]; M.append({'type': 'Feature', 'properties': {'kind': 'poi', 'poi': 'room', 'id': rid, 'label': label, 'name': SHORT.get(label, r[4]), 'floor': flo[r[2]], 'building': r[1], 'detail': r[12], 'approx': approx}, 'geometry': {'type': 'Point', 'coordinates': ll}})
+    r = RB[rid]; M.append({'type': 'Feature', 'properties': {'kind': 'poi', 'poi': 'room', 'id': rid, 'label': label, 'name': SHORT.get(label, r[4]), 'floor': flo[r[2]], 'level': LV[r[2]], 'building': r[1], 'detail': r[12], 'approx': approx}, 'geometry': {'type': 'Point', 'coordinates': ll}})
 for f in [f for f in M if f['properties'].get('poi') == 'room-label']:
     M.remove(f); roompin(LABEL[f['properties']['label']], f['properties']['label'], f['geometry']['coordinates'])
 for rid, lbl, b, dx, dy in [('assembly-hall', 'Assembly', 'A', 0, 0), ('council-chamber', 'Council', 'C', 0, 0), ('b-library', 'Library', 'B', 0, 0)]:
@@ -170,8 +175,12 @@ for rid, lbl, b, dx, dy in [('assembly-hall', 'Assembly', 'A', 0, 0), ('council-
 for f in M:
     p = f['properties']
     if p.get('poi') == 'service':
-        s = next(s for s in SERV if s[0] == p['ref']); p.update(name=s[1], floor=lab(s[3]), building=s[2], category=s[4], door=s[5])
+        s = next(s for s in SERV if s[0] == p['ref']); p.update(name=s[1], floor=lab(s[3]), level=s[3], building=s[2], category=s[4], door=s[5])
+    if p['kind'] == 'building' and p['id'] in LEVELS:      # floors: the map stacks one slab per level
+        lv = list(LEVELS[p['id']]); p.update(min_level=min(lv), max_level=max(lv), floor_h=3.2, height=round((max(lv) - min(lv) + 1) * 3.2, 1))
     if p.get('poi') == 'toilet-accessible':
+        pc = centroid('PREGNY')
+        if metres(f['geometry']['coordinates'], pc) < 45: p['near_door'] = 'PREGNY-GATE'
         t = [x for x in TOIL if x[0] == p.get('near_door')]
         if t: p['detail'] = f'Door {t[0][0]}: ' + ', '.join(lab(l).lower() for l in t[0][2]) + (f' ({t[0][3]})' if t[0][3] else '')
     if p['kind'] == 'door' and p['id'] in DNOTE: p['detail'] = DNOTE[p['id']]

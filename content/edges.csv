@@ -1,4 +1,8 @@
 from,to,distance_m,kind,accessible,both,title,text,icon,image,alt,verified,source
+g-pregny,in-PREGNY,,door,yes,no,Enter the Pregny Gate building,Reception and accreditation are here.,door,,,no,generated from PDF/seed
+in-PREGNY,g-pregny,,door,yes,no,,,,,,no,generated from PDF/seed
+in-PREGNY,h-PREGNY-0,5,walk,yes,no,,,,,,no,generated from PDF/seed
+h-PREGNY-0,in-PREGNY,5,walk,yes,no,,,,,,no,generated from PDF/seed
 h-A-0,h-A-1,4,stairs,no,no,Take the stairs to floor 1,Go up to floor 1.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
 h-A-0,h-A-1,3,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
 h-A-0,h-A-2,8,stairs,no,no,Take the stairs to floor 2,Go up to floor 2.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
@@ -299,6 +303,10 @@ h-S-2,h-S-3,4,stairs,no,no,Take the stairs to floor 3,Go up to floor 3.|Follow t
 h-S-3,h-S-2,4,stairs,no,no,Take the stairs to floor 2,Go down to floor 2.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
 h-S-3,h-S-4,4,stairs,no,no,Take the stairs to floor 4,Go up to floor 4.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
 h-S-4,h-S-3,4,stairs,no,no,Take the stairs to floor 3,Go down to floor 3.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-PREGNY-0,h-PREGNY-1,4,stairs,no,no,Take the stairs to floor 1,Go up to floor 1.|Follow the staircase signs.,stairs-up,,,no,generated from PDF/seed
+h-PREGNY-0,h-PREGNY-1,3,lift,yes,no,Take the lift to floor 1,Go to floor 1.|Follow the lift signs.,lift,,,no,generated from PDF/seed
+h-PREGNY-1,h-PREGNY-0,4,stairs,no,no,Take the stairs to ground floor,Go down to ground floor.|Follow the staircase signs.,stairs-down,,,no,generated from PDF/seed
+h-PREGNY-1,h-PREGNY-0,3,lift,yes,no,Take the lift to ground floor,Go to ground floor.|Follow the lift signs.,lift,,,no,generated from PDF/seed
 d-TEMPUS,in-TEMPUS,8,door,no,no,Enter Building TEMPUS through Door TEMPUS,Enter through Door TEMPUS.|Wear your badge so security staff can see it.,door,,,no,generated from PDF/seed
 in-TEMPUS,h-TEMPUS-0,10,walk,yes,no,,,,,,no,generated from PDF/seed
 h-TEMPUS-0,in-TEMPUS,10,walk,yes,no,,,,,,no,generated from PDF/seed
@@ -496,6 +504,10 @@ h-H-2,r-wc-h60-2,25,walk,yes,no,"Go to Accessible toilet, Building H, floor 2","
 r-wc-h60-2,h-H-2,25,walk,yes,no,,,,,,no,generated from PDF/seed
 h-TEMPUS-0,r-wc-tempus-0,25,walk,yes,no,"Go to Accessible toilet, Tempus, ground floor","Follow the signs to Accessible toilet, Tempus, ground floor on ground floor.",straight,,,no,generated from PDF/seed
 r-wc-tempus-0,h-TEMPUS-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-PREGNY-0,r-wc-pregny-gate-0,25,walk,yes,no,"Go to Accessible toilet, Pregny Gate building, ground floor","Follow the signs to Accessible toilet, Pregny Gate building, ground floor on ground floor.",straight,,,no,generated from PDF/seed
+r-wc-pregny-gate-0,h-PREGNY-0,25,walk,yes,no,,,,,,no,generated from PDF/seed
+h-PREGNY-1,r-wc-pregny-gate-1,25,walk,yes,no,"Go to Accessible toilet, Pregny Gate building, floor 1","Follow the signs to Accessible toilet, Pregny Gate building, floor 1 on floor 1.",straight,,,no,generated from PDF/seed
+r-wc-pregny-gate-1,h-PREGNY-1,25,walk,yes,no,,,,,,no,generated from PDF/seed
 g-peace,deck-1,6,walk,yes,no,Enter via the Peace Gate,"Scan your badge or QR code at the badge reader on the right-hand side of the turnstile, then proceed through the turnstile.",turnstile,,,yes,Visual_ideas.pptx
 deck-1,deck-2,70,walk,yes,no,Proceed down the path,Follow the accessible path from the turnstile.|Turn left at the intersection.,turn-left,,,yes,Visual_ideas.pptx
 deck-2,deck-3,45,cross,yes,no,Proceed down the path,Continue straight until you reach the crosswalk.|Cross the road to reach the sidewalk on the other side of the road.,cross,,,yes,Visual_ideas.pptx
@@ -516,63 +528,3 @@ in-A15,r-a-room-xiv,120,stairs,no,no,Go to Room XIV,"Once inside the building, t
 in-A15,r-a-room-x,110,stairs,no,no,Go to Room X,"Once inside the building, turn right and take staircase 16, which will be on your right. Go up one floor.|Exit staircase 16 to your left, turn left in front of the Assembly Hall and turn left again at the star on the ground.|Follow hallway AB: rooms X to XII (10 to 12) are on your left, in order.",stairs-up,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
 in-A15,r-a-room-xi,110,stairs,no,no,Go to Room XI,"Once inside the building, turn right and take staircase 16, which will be on your right. Go up one floor.|Exit staircase 16 to your left, turn left in front of the Assembly Hall and turn left again at the star on the ground.|Follow hallway AB: rooms X to XII (10 to 12) are on your left, in order.",stairs-up,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
 in-A15,r-a-room-xii,110,stairs,no,no,Go to Room XII,"Once inside the building, turn right and take staircase 16, which will be on your right. Go up one floor.|Exit staircase 16 to your left, turn left in front of the Assembly Hall and turn left again at the star on the ground.|Follow hallway AB: rooms X to XII (10 to 12) are on your left, in order.",stairs-up,,,yes,https://www.ungeneva.org/en/about/practical-information/directions
-d-A18,d-B20,,walk,yes,no,Walk to Door B20,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-B20,d-A18,,walk,yes,no,Walk to Door A18,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A18,d-E39,,walk,yes,no,Walk to Door E39,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-E39,d-A18,,walk,yes,no,Walk to Door A18,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A17,d-E39,,walk,yes,no,Walk to Door E39,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-E39,d-A17,,walk,yes,no,Walk to Door A17,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-D9,d-C6,,walk,yes,no,Walk to Door C6,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-C6,d-D9,,walk,yes,no,Walk to Door D9,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-S1,d-TEMPUS,,walk,yes,no,Walk to Door TEMPUS,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-TEMPUS,d-S1,,walk,yes,no,Walk to Door S1,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A18,d-H60,,walk,yes,no,Walk to Door H60,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-H60,d-A18,,walk,yes,no,Walk to Door A18,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-E40,d-H60,,walk,yes,no,Walk to Door H60,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-H60,d-E40,,walk,yes,no,Walk to Door E40,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-S2,d-TEMPUS,,walk,yes,no,Walk to Door TEMPUS,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-TEMPUS,d-S2,,walk,yes,no,Walk to Door S2,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A15,d-A13,,walk,yes,no,Walk to Door A13,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A13,d-A15,,walk,yes,no,Walk to Door A15,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-E40,d-E39,,walk,yes,no,Walk to Door E39,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-E39,d-E40,,walk,yes,no,Walk to Door E40,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-B20,d-A15,,walk,yes,no,Walk to Door A15,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A15,d-B20,,walk,yes,no,Walk to Door B20,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A18,d-A17,,walk,yes,no,Walk to Door A17,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A17,d-A18,,walk,yes,no,Walk to Door A18,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A17,g-pregny,,walk,yes,no,Walk to Pregny Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-g-pregny,d-A17,,walk,yes,no,Walk to Door A17,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-S1,g-nations,,walk,yes,no,Walk to Nations Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-g-nations,d-S1,,walk,yes,no,Walk to Door S1,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-H60,d-E39,,walk,yes,no,Walk to Door E39,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-E39,d-H60,,walk,yes,no,Walk to Door H60,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-g-peace,d-TEMPUS,,walk,yes,no,Walk to Door TEMPUS,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-TEMPUS,g-peace,,walk,yes,no,Walk to Peace Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-S2,d-S1,,walk,yes,no,Walk to Door S1,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-S1,d-S2,,walk,yes,no,Walk to Door S2,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-S2,g-nations,,walk,yes,no,Walk to Nations Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-g-nations,d-S2,,walk,yes,no,Walk to Door S2,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-g-peace,g-nations,,walk,yes,no,Walk to Nations Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-g-nations,g-peace,,walk,yes,no,Walk to Peace Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-B20,d-A17,,walk,yes,no,Walk to Door A17,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A17,d-B20,,walk,yes,no,Walk to Door B20,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-D9,d-C21,,walk,yes,no,Walk to Door C21,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-C21,d-D9,,walk,yes,no,Walk to Door D9,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-C21,d-A13,,walk,yes,no,Walk to Door A13,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A13,d-C21,,walk,yes,no,Walk to Door C21,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-D9,d-S1,,walk,yes,no,Walk to Door S1,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-S1,d-D9,,walk,yes,no,Walk to Door D9,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-D9,d-A13,,walk,yes,no,Walk to Door A13,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A13,d-D9,,walk,yes,no,Walk to Door D9,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A17,d-A15,,walk,yes,no,Walk to Door A15,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A15,d-A17,,walk,yes,no,Walk to Door A17,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-C6,d-C21,,walk,yes,no,Walk to Door C21,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-C21,d-C6,,walk,yes,no,Walk to Door C6,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-E40,d-A18,,walk,yes,no,Walk to Door A18,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A18,d-E40,,walk,yes,no,Walk to Door E40,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A18,d-A15,,walk,yes,no,Walk to Door A15,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A15,d-A18,,walk,yes,no,Walk to Door A18,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-C6,d-A13,,walk,yes,no,Walk to Door A13,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A13,d-C6,,walk,yes,no,Walk to Door C6,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-d-A13,g-pregny,,walk,yes,no,Walk to Pregny Gate,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed
-g-pregny,d-A13,,walk,yes,no,Walk to Door A13,Follow the signs and paths on the grounds.|Estimated route: check on site.,straight,,,no,generated from PDF/seed

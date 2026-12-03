@@ -93,3 +93,5 @@ wc-h60-0,H,H-L0,,"Accessible toilet, Building H, ground floor",Toilet,,yes,toile
 wc-h60-1,H,H-L1,,"Accessible toilet, Building H, floor 1",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-h60-1,no,yes,Listed under Door H60 all floors (floor numbers assumed)
 wc-h60-2,H,H-L2,,"Accessible toilet, Building H, floor 2",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-h60-2,no,yes,Listed under Door H60 all floors (floor numbers assumed)
 wc-tempus-0,TEMPUS,TEMPUS-L0,,"Accessible toilet, Tempus, ground floor",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-tempus-0,no,yes,Listed under Door TEMPUS
+wc-pregny-gate-0,PREGNY,PREGNY-L0,,"Accessible toilet, Pregny Gate building, ground floor",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-pregny-gate-0,no,yes,Listed under Door PREGNY-GATE at the main entrance (Pregny Gate)
+wc-pregny-gate-1,PREGNY,PREGNY-L1,,"Accessible toilet, Pregny Gate building, floor 1",Toilet,,yes,toilet|WC|restroom|bathroom|accessible toilet,r-wc-pregny-gate-1,no,yes,Listed under Door PREGNY-GATE at the main entrance (Pregny Gate)

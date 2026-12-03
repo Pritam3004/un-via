@@ -2,22 +2,29 @@
 
 The Map icon (top right of every screen) opens a 3D view of the grounds: extruded buildings, the current route, and layers for accessible toilets, food and shops, services, doors and gates, transport and smoking shelters. Tap a pin for details.
 
-## Where the data comes from
-`public/data/campus-map.json` was generated from the UNOG visitor map PDF (page 2 is vector, so shapes were read directly):
+## Where the data comes from (outside map)
+The outdoor map is built from **real OpenStreetMap data** (c) OpenStreetMap contributors, ODbL, and the UNOG visitor-map PDF is only used to know *which* building is which.
 
 ```
-pip install pdfplumber
-python scripts/extract_pdf_map.py Palais_des_Nations_Map_05092022_EN.pdf   # buildings, doors, gates, toilets, shelters, pins
-python scripts/seed_unog.py                                                  # CSV content, pin names, door notes
-npm run dev
+node scripts/fetch-osm.mjs        # downloads buildings, footpaths, entrances, gates, parks, water  -> content/map/osm-raw.json
+python scripts/refine-to-osm.py   # fits the PDF buildings onto the real footprints, snaps doors, builds the footpath network
+npm run dev                       # build-content links gates and doors to the footpath network
 ```
-Building heights are estimates (about 3 m per floor from the floor numbers in the PDF). There is no indoor geometry yet: floors, rooms and corridors appear in the steps, not on the map.
+`refine-to-osm.py` reads `content/map/pdf-campus-map.json` (the PDF-derived shapes and pins) and writes `public/data/campus-map.json`, the gate/door/hub coordinates in `content/nodes.csv`, and `content/map/outdoor-network.json`. To regenerate the PDF-derived input from scratch see `scripts/extract_pdf_map.py` and `scripts/seed_unog.py` (needs `pip install pdfplumber`).
 
-## Georeferencing is an estimate
-The PDF has no coordinates. `content/map/calibration.json` places it using the Palais coordinate from Wikipedia, a scale from UNOG's statement that the buildings are 850 m long, and a rotation of 50 degrees (the buildings run SW to NE). Expect errors of tens of metres. To calibrate:
-1. Pick two points you can read on a real map (e.g. the centres of Building A and Building H).
-2. Compare with where the app puts them and adjust `anchor_lnglat`, `metres_per_pt` and `bearing_of_page_right_deg`.
-3. Re-run both scripts.
+What is accurate today
+- **Building footprints** follow the real walls (OpenStreetMap). The Palais complex (A, B, C, D, S) is one merged polygon in OpenStreetMap, so it was fitted as one piece (moved about 8 m) and then each building was nudged. The big hall to the east of Building A is drawn as a grey block because the PDF has no separate shape for it.
+- **Footpaths** are the real OpenStreetMap footpaths. Routes between gates and doors follow them, so distances are real, not straight lines.
+- **E39, E40, A17, B20 and the Pregny Gate** use the position mapped in OpenStreetMap.
+- **Every other door and gate** is an estimate (marked `CONFIRM` in `content/map/anchors.csv`). Peace Gate and Nations Gate come from the PDF and are not confirmed.
+
+## Fixing a position: `content/map/anchors.csv`
+Fill `lng` and `lat` for any door or gate that is in the wrong place, then run `python scripts/refine-to-osm.py` again. Measured values always win. Right-click the exact spot in Google Maps (satellite): the first menu line is `lat, lng`; this file wants **lng first**. The file is created once and never overwritten.
+
+Not yet done: Building H, Villa La Fenetre, Villa Les Feuillantines and Mail Centre have no matching OpenStreetMap footprint and keep their PDF position. Pins (rooms, toilets, services) move with their building, so they are only as accurate as it is; indoor routes are still the generated hub-and-spoke graph.
+
+## Floors
+Each building with floor data is drawn as one slab per level (about 3.2 m each, alternating tint, thin gap). The floor buttons above the map cut the building away above the chosen floor and highlight it; conference-room and service pins are shown at their floor's height and only for the chosen floor. Floor ranges come from the PDF tables (`LEVELS` in `scripts/seed_unog.py`): A 0-8, B 0-3, C 0-4, E 0-6, S -1-4, H 0-2 (assumed), Tempus 0, Pregny Gate building 0-1 (assumed). The lowest level of each building is drawn at ground height, so real slopes are ignored.
 
 ## Replacing it with your QGIS map
 Export your layers as GeoJSON (WGS84) with this schema and overwrite `public/data/campus-map.json`; no code change is needed.
